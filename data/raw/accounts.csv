@@ -1,0 +1,2401 @@
+account_id,market,segment,industry,employee_count
+A00000,France,Enterprise,Manufacturing,5294
+A00001,France,SMB,Logistics,25
+A00002,Germany,SMB,Manufacturing,55
+A00003,France,Mid-market,Professional Services,837
+A00004,Germany,SMB,Logistics,75
+A00005,Belgium,Mid-market,Logistics,835
+A00006,Belgium,SMB,Technology,67
+A00007,Belgium,Mid-market,Manufacturing,889
+A00008,Netherlands,SMB,Manufacturing,32
+A00009,UK,SMB,Retail,14
+A00010,Netherlands,Mid-market,Technology,202
+A00011,UK,Enterprise,Logistics,9932
+A00012,Netherlands,SMB,Retail,67
+A00013,France,Mid-market,Professional Services,323
+A00014,Netherlands,SMB,Technology,86
+A00015,Netherlands,SMB,Logistics,37
+A00016,Belgium,SMB,Manufacturing,63
+A00017,Belgium,Mid-market,Logistics,324
+A00018,Netherlands,SMB,Professional Services,18
+A00019,UK,Mid-market,Professional Services,340
+A00020,Germany,SMB,Logistics,30
+A00021,Germany,Enterprise,Manufacturing,5973
+A00022,Germany,Mid-market,Manufacturing,118
+A00023,France,SMB,Manufacturing,31
+A00024,Netherlands,SMB,Technology,61
+A00025,France,SMB,Technology,45
+A00026,Germany,Enterprise,Logistics,6723
+A00027,Netherlands,SMB,Technology,69
+A00028,Germany,Mid-market,Logistics,968
+A00029,Belgium,SMB,Manufacturing,85
+A00030,Belgium,Mid-market,Retail,305
+A00031,Germany,SMB,Logistics,72
+A00032,Germany,SMB,Technology,66
+A00033,Belgium,Enterprise,Logistics,6348
+A00034,Belgium,SMB,Retail,81
+A00035,UK,Mid-market,Manufacturing,232
+A00036,UK,SMB,Logistics,43
+A00037,UK,SMB,Logistics,83
+A00038,UK,Enterprise,Retail,9029
+A00039,France,Mid-market,Technology,133
+A00040,Germany,Mid-market,Logistics,524
+A00041,Germany,SMB,Technology,33
+A00042,Germany,SMB,Retail,25
+A00043,Belgium,SMB,Retail,15
+A00044,Belgium,Mid-market,Retail,584
+A00045,UK,SMB,Manufacturing,70
+A00046,Netherlands,SMB,Logistics,57
+A00047,France,SMB,Professional Services,43
+A00048,Germany,SMB,Professional Services,79
+A00049,UK,SMB,Technology,68
+A00050,Germany,SMB,Professional Services,91
+A00051,Netherlands,Enterprise,Technology,4123
+A00052,France,Mid-market,Logistics,315
+A00053,UK,SMB,Retail,51
+A00054,UK,Mid-market,Technology,556
+A00055,Netherlands,Mid-market,Logistics,512
+A00056,Germany,SMB,Technology,84
+A00057,Netherlands,SMB,Retail,14
+A00058,Germany,SMB,Professional Services,57
+A00059,France,SMB,Professional Services,48
+A00060,Germany,Mid-market,Logistics,289
+A00061,Netherlands,Enterprise,Retail,6769
+A00062,France,SMB,Retail,82
+A00063,Netherlands,Mid-market,Retail,591
+A00064,Germany,SMB,Manufacturing,17
+A00065,Netherlands,Mid-market,Professional Services,167
+A00066,Netherlands,Mid-market,Retail,479
+A00067,France,SMB,Technology,70
+A00068,UK,SMB,Professional Services,38
+A00069,Belgium,Mid-market,Professional Services,377
+A00070,Netherlands,Enterprise,Logistics,8740
+A00071,Netherlands,SMB,Retail,11
+A00072,Germany,SMB,Professional Services,17
+A00073,Belgium,SMB,Retail,24
+A00074,Belgium,Mid-market,Retail,985
+A00075,UK,Mid-market,Professional Services,547
+A00076,Germany,Mid-market,Professional Services,242
+A00077,Netherlands,Mid-market,Retail,379
+A00078,Netherlands,Enterprise,Technology,9724
+A00079,Netherlands,Mid-market,Retail,724
+A00080,Netherlands,SMB,Manufacturing,30
+A00081,UK,Mid-market,Logistics,316
+A00082,Germany,SMB,Retail,16
+A00083,UK,SMB,Manufacturing,79
+A00084,France,Enterprise,Technology,2236
+A00085,France,Mid-market,Retail,357
+A00086,France,Enterprise,Manufacturing,4135
+A00087,UK,SMB,Logistics,65
+A00088,Netherlands,Mid-market,Retail,645
+A00089,Netherlands,SMB,Manufacturing,81
+A00090,France,SMB,Technology,36
+A00091,Germany,SMB,Manufacturing,44
+A00092,France,Mid-market,Logistics,449
+A00093,Belgium,SMB,Logistics,14
+A00094,France,Enterprise,Manufacturing,7638
+A00095,Germany,SMB,Technology,58
+A00096,Germany,SMB,Technology,52
+A00097,Belgium,Mid-market,Retail,995
+A00098,Germany,SMB,Professional Services,26
+A00099,France,Enterprise,Technology,9720
+A00100,France,Mid-market,Manufacturing,712
+A00101,Belgium,SMB,Technology,29
+A00102,Belgium,Mid-market,Retail,710
+A00103,France,Mid-market,Retail,780
+A00104,Germany,Mid-market,Retail,426
+A00105,Germany,Mid-market,Technology,410
+A00106,France,Mid-market,Manufacturing,851
+A00107,Germany,Mid-market,Logistics,244
+A00108,Belgium,SMB,Manufacturing,11
+A00109,Germany,Mid-market,Manufacturing,699
+A00110,Belgium,Enterprise,Retail,9158
+A00111,Belgium,Mid-market,Logistics,550
+A00112,UK,Mid-market,Manufacturing,221
+A00113,Netherlands,SMB,Professional Services,58
+A00114,Belgium,Mid-market,Professional Services,326
+A00115,Netherlands,Enterprise,Professional Services,8446
+A00116,Germany,SMB,Logistics,65
+A00117,Netherlands,SMB,Retail,40
+A00118,Netherlands,Mid-market,Logistics,662
+A00119,Netherlands,SMB,Professional Services,70
+A00120,Netherlands,Mid-market,Professional Services,710
+A00121,UK,SMB,Professional Services,42
+A00122,Netherlands,SMB,Technology,61
+A00123,Germany,Mid-market,Logistics,138
+A00124,Belgium,Mid-market,Manufacturing,463
+A00125,UK,Mid-market,Manufacturing,440
+A00126,UK,Mid-market,Logistics,581
+A00127,Netherlands,Mid-market,Technology,955
+A00128,UK,Mid-market,Technology,958
+A00129,Belgium,Mid-market,Manufacturing,534
+A00130,Netherlands,Mid-market,Retail,681
+A00131,France,Mid-market,Retail,197
+A00132,UK,SMB,Professional Services,53
+A00133,Germany,SMB,Technology,71
+A00134,Netherlands,Mid-market,Manufacturing,714
+A00135,UK,Enterprise,Logistics,9670
+A00136,UK,Mid-market,Professional Services,519
+A00137,UK,SMB,Professional Services,91
+A00138,UK,Mid-market,Retail,980
+A00139,UK,SMB,Logistics,61
+A00140,France,Mid-market,Logistics,182
+A00141,Netherlands,Mid-market,Technology,438
+A00142,Belgium,Mid-market,Professional Services,788
+A00143,Germany,Mid-market,Technology,622
+A00144,France,SMB,Retail,94
+A00145,Belgium,SMB,Retail,83
+A00146,UK,Enterprise,Manufacturing,1569
+A00147,Germany,Mid-market,Professional Services,875
+A00148,Germany,SMB,Retail,42
+A00149,Belgium,SMB,Manufacturing,83
+A00150,Netherlands,SMB,Retail,55
+A00151,France,SMB,Retail,50
+A00152,Belgium,SMB,Technology,16
+A00153,France,SMB,Logistics,20
+A00154,Germany,Enterprise,Retail,6357
+A00155,UK,SMB,Technology,61
+A00156,Germany,SMB,Logistics,59
+A00157,Belgium,SMB,Retail,24
+A00158,France,SMB,Retail,55
+A00159,Netherlands,Mid-market,Professional Services,154
+A00160,France,SMB,Professional Services,22
+A00161,Netherlands,Mid-market,Manufacturing,548
+A00162,UK,Mid-market,Technology,655
+A00163,Belgium,SMB,Retail,68
+A00164,Germany,Mid-market,Manufacturing,983
+A00165,France,Enterprise,Retail,8687
+A00166,Belgium,SMB,Retail,44
+A00167,Germany,SMB,Retail,80
+A00168,Germany,Enterprise,Retail,1860
+A00169,France,Enterprise,Retail,8715
+A00170,Germany,Mid-market,Technology,447
+A00171,Belgium,Mid-market,Retail,784
+A00172,Netherlands,SMB,Logistics,97
+A00173,UK,Mid-market,Manufacturing,732
+A00174,Germany,SMB,Professional Services,92
+A00175,France,SMB,Retail,10
+A00176,Netherlands,Mid-market,Logistics,253
+A00177,Germany,Enterprise,Professional Services,6634
+A00178,Belgium,Mid-market,Manufacturing,586
+A00179,Germany,SMB,Retail,20
+A00180,Netherlands,SMB,Technology,74
+A00181,France,Enterprise,Technology,1528
+A00182,Netherlands,Enterprise,Logistics,9916
+A00183,Germany,Mid-market,Logistics,240
+A00184,France,Mid-market,Manufacturing,500
+A00185,France,SMB,Retail,84
+A00186,Belgium,SMB,Professional Services,56
+A00187,Belgium,SMB,Retail,76
+A00188,UK,SMB,Professional Services,73
+A00189,Netherlands,SMB,Retail,95
+A00190,Germany,Mid-market,Logistics,517
+A00191,Netherlands,SMB,Manufacturing,98
+A00192,Netherlands,SMB,Retail,56
+A00193,Germany,Mid-market,Logistics,903
+A00194,France,SMB,Retail,75
+A00195,UK,SMB,Manufacturing,21
+A00196,Belgium,Mid-market,Logistics,679
+A00197,Belgium,SMB,Manufacturing,89
+A00198,Belgium,Mid-market,Professional Services,215
+A00199,Netherlands,Enterprise,Retail,8547
+A00200,UK,SMB,Logistics,19
+A00201,UK,Enterprise,Retail,8839
+A00202,Netherlands,Enterprise,Professional Services,8100
+A00203,France,Mid-market,Technology,236
+A00204,UK,Mid-market,Professional Services,753
+A00205,France,Mid-market,Retail,205
+A00206,UK,Mid-market,Professional Services,611
+A00207,UK,Mid-market,Manufacturing,931
+A00208,France,SMB,Manufacturing,28
+A00209,Netherlands,Enterprise,Professional Services,2564
+A00210,Germany,Mid-market,Technology,480
+A00211,Germany,Mid-market,Retail,431
+A00212,France,SMB,Technology,14
+A00213,France,SMB,Logistics,51
+A00214,France,SMB,Technology,33
+A00215,Netherlands,SMB,Manufacturing,21
+A00216,Germany,SMB,Manufacturing,34
+A00217,Belgium,SMB,Manufacturing,11
+A00218,Netherlands,SMB,Technology,92
+A00219,Germany,Mid-market,Logistics,994
+A00220,UK,SMB,Manufacturing,43
+A00221,Netherlands,Enterprise,Professional Services,8889
+A00222,France,SMB,Professional Services,51
+A00223,Germany,SMB,Technology,92
+A00224,Netherlands,SMB,Retail,25
+A00225,France,Mid-market,Technology,356
+A00226,France,SMB,Professional Services,76
+A00227,Netherlands,Mid-market,Technology,298
+A00228,Netherlands,Enterprise,Professional Services,8411
+A00229,Netherlands,SMB,Technology,48
+A00230,Belgium,Mid-market,Technology,463
+A00231,UK,SMB,Professional Services,50
+A00232,Netherlands,SMB,Retail,81
+A00233,Germany,SMB,Retail,10
+A00234,Germany,SMB,Manufacturing,77
+A00235,Germany,Mid-market,Logistics,801
+A00236,Germany,Mid-market,Manufacturing,839
+A00237,Netherlands,Mid-market,Retail,997
+A00238,France,SMB,Logistics,80
+A00239,Germany,Mid-market,Logistics,575
+A00240,Germany,SMB,Technology,51
+A00241,Germany,SMB,Logistics,44
+A00242,UK,SMB,Retail,84
+A00243,Belgium,Mid-market,Technology,453
+A00244,France,Enterprise,Technology,6153
+A00245,Germany,SMB,Manufacturing,18
+A00246,UK,Mid-market,Retail,385
+A00247,UK,Mid-market,Technology,339
+A00248,Netherlands,Mid-market,Manufacturing,491
+A00249,UK,Mid-market,Manufacturing,551
+A00250,Belgium,Mid-market,Technology,744
+A00251,Netherlands,Mid-market,Logistics,488
+A00252,Belgium,Enterprise,Logistics,2353
+A00253,Netherlands,SMB,Manufacturing,59
+A00254,Netherlands,Enterprise,Technology,1492
+A00255,Netherlands,SMB,Professional Services,86
+A00256,France,Mid-market,Logistics,793
+A00257,Belgium,SMB,Technology,30
+A00258,France,SMB,Professional Services,33
+A00259,Netherlands,SMB,Technology,12
+A00260,Netherlands,SMB,Technology,42
+A00261,UK,SMB,Professional Services,13
+A00262,UK,SMB,Retail,94
+A00263,Belgium,SMB,Retail,22
+A00264,Netherlands,SMB,Manufacturing,69
+A00265,UK,Mid-market,Manufacturing,613
+A00266,Belgium,Enterprise,Manufacturing,3131
+A00267,France,Mid-market,Technology,827
+A00268,Netherlands,SMB,Retail,19
+A00269,UK,SMB,Logistics,89
+A00270,France,Enterprise,Professional Services,7663
+A00271,Netherlands,SMB,Retail,67
+A00272,Germany,SMB,Technology,89
+A00273,France,Enterprise,Professional Services,4628
+A00274,Netherlands,Enterprise,Logistics,3534
+A00275,Germany,SMB,Logistics,23
+A00276,France,Mid-market,Professional Services,931
+A00277,UK,SMB,Manufacturing,46
+A00278,Netherlands,Mid-market,Professional Services,846
+A00279,France,SMB,Manufacturing,39
+A00280,UK,SMB,Professional Services,95
+A00281,UK,Mid-market,Technology,883
+A00282,UK,SMB,Retail,37
+A00283,Netherlands,Mid-market,Logistics,538
+A00284,UK,SMB,Logistics,81
+A00285,UK,Enterprise,Logistics,3035
+A00286,Germany,Mid-market,Logistics,121
+A00287,France,SMB,Retail,35
+A00288,France,Mid-market,Professional Services,631
+A00289,France,SMB,Manufacturing,22
+A00290,Germany,SMB,Logistics,40
+A00291,UK,SMB,Retail,92
+A00292,UK,Enterprise,Retail,1675
+A00293,Germany,Mid-market,Logistics,145
+A00294,UK,Enterprise,Retail,4814
+A00295,Germany,Enterprise,Manufacturing,1115
+A00296,Belgium,Enterprise,Logistics,1250
+A00297,France,SMB,Retail,26
+A00298,France,Enterprise,Manufacturing,1920
+A00299,Netherlands,Mid-market,Retail,829
+A00300,Belgium,SMB,Logistics,21
+A00301,Germany,Mid-market,Retail,571
+A00302,Germany,SMB,Manufacturing,73
+A00303,Netherlands,SMB,Logistics,66
+A00304,UK,SMB,Retail,68
+A00305,Netherlands,SMB,Manufacturing,42
+A00306,Belgium,SMB,Logistics,89
+A00307,UK,Enterprise,Logistics,1618
+A00308,Netherlands,Mid-market,Professional Services,196
+A00309,France,Mid-market,Logistics,870
+A00310,France,SMB,Retail,16
+A00311,Germany,SMB,Technology,27
+A00312,Belgium,SMB,Professional Services,25
+A00313,France,Mid-market,Retail,129
+A00314,France,SMB,Manufacturing,20
+A00315,France,Mid-market,Manufacturing,615
+A00316,UK,Mid-market,Logistics,695
+A00317,Belgium,Mid-market,Logistics,174
+A00318,Germany,Enterprise,Manufacturing,9481
+A00319,UK,SMB,Professional Services,18
+A00320,UK,Enterprise,Technology,7183
+A00321,UK,Mid-market,Professional Services,820
+A00322,Belgium,Mid-market,Professional Services,568
+A00323,Germany,Mid-market,Technology,542
+A00324,Belgium,Mid-market,Technology,198
+A00325,Germany,Enterprise,Manufacturing,3173
+A00326,Germany,SMB,Professional Services,86
+A00327,France,Mid-market,Logistics,413
+A00328,UK,Mid-market,Manufacturing,131
+A00329,France,SMB,Professional Services,75
+A00330,Germany,Enterprise,Logistics,7152
+A00331,France,SMB,Logistics,15
+A00332,Germany,Mid-market,Professional Services,145
+A00333,Belgium,SMB,Logistics,20
+A00334,Germany,SMB,Retail,14
+A00335,France,Mid-market,Retail,654
+A00336,Germany,SMB,Retail,21
+A00337,Germany,SMB,Logistics,64
+A00338,UK,SMB,Manufacturing,25
+A00339,Germany,SMB,Manufacturing,97
+A00340,Netherlands,Mid-market,Logistics,753
+A00341,Germany,Enterprise,Retail,4370
+A00342,France,SMB,Technology,48
+A00343,Netherlands,Mid-market,Logistics,158
+A00344,Germany,SMB,Professional Services,14
+A00345,Netherlands,Mid-market,Retail,583
+A00346,France,SMB,Manufacturing,12
+A00347,Belgium,SMB,Professional Services,67
+A00348,UK,SMB,Manufacturing,44
+A00349,Germany,Mid-market,Manufacturing,225
+A00350,UK,SMB,Manufacturing,58
+A00351,Germany,SMB,Retail,59
+A00352,Belgium,Mid-market,Manufacturing,771
+A00353,France,Mid-market,Logistics,277
+A00354,Belgium,SMB,Professional Services,59
+A00355,Belgium,Mid-market,Technology,860
+A00356,France,Enterprise,Professional Services,3429
+A00357,Germany,SMB,Professional Services,85
+A00358,France,Mid-market,Technology,751
+A00359,UK,SMB,Manufacturing,48
+A00360,UK,Mid-market,Professional Services,894
+A00361,UK,SMB,Retail,97
+A00362,Netherlands,Mid-market,Logistics,313
+A00363,France,SMB,Professional Services,98
+A00364,Netherlands,SMB,Retail,10
+A00365,Belgium,Enterprise,Technology,2163
+A00366,UK,SMB,Logistics,13
+A00367,Netherlands,Enterprise,Manufacturing,4309
+A00368,Belgium,Enterprise,Retail,9432
+A00369,UK,Enterprise,Logistics,6402
+A00370,UK,SMB,Manufacturing,65
+A00371,Germany,Mid-market,Technology,176
+A00372,Netherlands,SMB,Logistics,56
+A00373,UK,SMB,Retail,44
+A00374,UK,Enterprise,Technology,5314
+A00375,France,Mid-market,Logistics,335
+A00376,UK,Mid-market,Professional Services,281
+A00377,Netherlands,SMB,Professional Services,95
+A00378,Belgium,Mid-market,Professional Services,602
+A00379,Netherlands,Mid-market,Logistics,470
+A00380,UK,SMB,Technology,16
+A00381,Belgium,Enterprise,Professional Services,7864
+A00382,UK,SMB,Logistics,52
+A00383,France,SMB,Manufacturing,44
+A00384,Netherlands,Mid-market,Technology,700
+A00385,Netherlands,Enterprise,Manufacturing,2186
+A00386,Germany,SMB,Retail,57
+A00387,Belgium,SMB,Professional Services,87
+A00388,Netherlands,SMB,Technology,51
+A00389,UK,Enterprise,Retail,1003
+A00390,Germany,SMB,Professional Services,30
+A00391,France,SMB,Logistics,15
+A00392,Germany,Enterprise,Manufacturing,5501
+A00393,France,SMB,Technology,42
+A00394,France,Mid-market,Manufacturing,219
+A00395,Netherlands,SMB,Logistics,71
+A00396,France,Mid-market,Retail,258
+A00397,Belgium,SMB,Professional Services,40
+A00398,UK,SMB,Manufacturing,98
+A00399,Germany,SMB,Retail,15
+A00400,UK,Mid-market,Technology,322
+A00401,UK,Mid-market,Logistics,386
+A00402,UK,SMB,Professional Services,55
+A00403,Germany,SMB,Logistics,32
+A00404,UK,Enterprise,Manufacturing,9730
+A00405,France,SMB,Retail,10
+A00406,Netherlands,SMB,Logistics,95
+A00407,Germany,Mid-market,Manufacturing,581
+A00408,Belgium,SMB,Logistics,13
+A00409,Netherlands,SMB,Logistics,20
+A00410,France,SMB,Retail,19
+A00411,Belgium,SMB,Manufacturing,35
+A00412,Netherlands,Mid-market,Professional Services,399
+A00413,France,Mid-market,Manufacturing,677
+A00414,Germany,Mid-market,Manufacturing,380
+A00415,France,SMB,Manufacturing,75
+A00416,Germany,Mid-market,Logistics,364
+A00417,UK,SMB,Logistics,33
+A00418,Netherlands,Mid-market,Retail,347
+A00419,UK,SMB,Manufacturing,39
+A00420,Belgium,Mid-market,Manufacturing,853
+A00421,UK,SMB,Technology,32
+A00422,UK,SMB,Manufacturing,34
+A00423,Netherlands,SMB,Logistics,96
+A00424,UK,SMB,Professional Services,68
+A00425,France,SMB,Manufacturing,27
+A00426,UK,Mid-market,Professional Services,881
+A00427,UK,Mid-market,Manufacturing,264
+A00428,France,SMB,Retail,24
+A00429,Germany,Enterprise,Technology,5005
+A00430,Netherlands,Mid-market,Logistics,722
+A00431,Netherlands,Enterprise,Professional Services,2703
+A00432,Germany,Mid-market,Logistics,777
+A00433,UK,Mid-market,Technology,241
+A00434,France,Mid-market,Logistics,803
+A00435,France,Mid-market,Retail,186
+A00436,Germany,Enterprise,Manufacturing,5179
+A00437,France,SMB,Professional Services,67
+A00438,Belgium,SMB,Professional Services,33
+A00439,UK,SMB,Retail,65
+A00440,Belgium,Enterprise,Retail,7197
+A00441,Belgium,SMB,Professional Services,68
+A00442,UK,Mid-market,Technology,457
+A00443,France,Mid-market,Retail,795
+A00444,UK,Enterprise,Retail,7584
+A00445,Germany,SMB,Manufacturing,39
+A00446,Netherlands,Mid-market,Professional Services,760
+A00447,France,Enterprise,Manufacturing,9265
+A00448,Netherlands,SMB,Manufacturing,83
+A00449,Netherlands,Mid-market,Manufacturing,759
+A00450,UK,SMB,Retail,78
+A00451,Belgium,Mid-market,Logistics,824
+A00452,Germany,SMB,Logistics,36
+A00453,UK,SMB,Manufacturing,74
+A00454,Netherlands,SMB,Manufacturing,27
+A00455,Germany,SMB,Logistics,42
+A00456,Belgium,SMB,Professional Services,94
+A00457,Germany,Mid-market,Professional Services,354
+A00458,Belgium,SMB,Manufacturing,85
+A00459,UK,SMB,Logistics,48
+A00460,Netherlands,Mid-market,Professional Services,288
+A00461,Netherlands,Mid-market,Logistics,187
+A00462,UK,Mid-market,Retail,593
+A00463,France,Enterprise,Professional Services,5061
+A00464,France,SMB,Retail,56
+A00465,France,Mid-market,Logistics,138
+A00466,France,SMB,Technology,34
+A00467,Belgium,Mid-market,Logistics,103
+A00468,France,Enterprise,Manufacturing,3722
+A00469,Netherlands,Mid-market,Manufacturing,938
+A00470,Belgium,Mid-market,Logistics,237
+A00471,Belgium,Mid-market,Technology,720
+A00472,Netherlands,SMB,Manufacturing,10
+A00473,Germany,Mid-market,Technology,605
+A00474,Belgium,Mid-market,Technology,928
+A00475,Belgium,Enterprise,Retail,4069
+A00476,Netherlands,SMB,Retail,27
+A00477,Netherlands,SMB,Logistics,61
+A00478,France,Mid-market,Logistics,351
+A00479,France,SMB,Logistics,90
+A00480,UK,SMB,Logistics,86
+A00481,France,SMB,Technology,68
+A00482,UK,Mid-market,Technology,675
+A00483,Germany,SMB,Logistics,64
+A00484,France,SMB,Technology,76
+A00485,Netherlands,SMB,Logistics,51
+A00486,France,Enterprise,Retail,9727
+A00487,Netherlands,Mid-market,Technology,411
+A00488,France,SMB,Manufacturing,10
+A00489,Germany,SMB,Manufacturing,72
+A00490,Netherlands,Mid-market,Retail,696
+A00491,Netherlands,SMB,Manufacturing,98
+A00492,France,Mid-market,Professional Services,455
+A00493,UK,SMB,Technology,48
+A00494,Netherlands,Enterprise,Technology,6058
+A00495,France,SMB,Logistics,45
+A00496,Germany,Mid-market,Manufacturing,806
+A00497,UK,SMB,Professional Services,48
+A00498,France,Enterprise,Professional Services,8052
+A00499,UK,Enterprise,Retail,4829
+A00500,Germany,Mid-market,Retail,302
+A00501,Netherlands,SMB,Retail,99
+A00502,France,SMB,Technology,57
+A00503,Belgium,Mid-market,Retail,736
+A00504,UK,Mid-market,Retail,632
+A00505,UK,SMB,Logistics,42
+A00506,UK,SMB,Manufacturing,97
+A00507,Belgium,SMB,Professional Services,43
+A00508,Germany,Mid-market,Logistics,993
+A00509,France,Mid-market,Professional Services,487
+A00510,Netherlands,Mid-market,Technology,120
+A00511,France,Mid-market,Professional Services,133
+A00512,Germany,SMB,Manufacturing,97
+A00513,Netherlands,SMB,Logistics,57
+A00514,Germany,SMB,Manufacturing,44
+A00515,France,Mid-market,Logistics,830
+A00516,Germany,SMB,Manufacturing,65
+A00517,UK,SMB,Technology,69
+A00518,France,SMB,Logistics,71
+A00519,UK,SMB,Logistics,27
+A00520,Belgium,Mid-market,Technology,179
+A00521,Netherlands,SMB,Logistics,75
+A00522,Germany,SMB,Manufacturing,11
+A00523,Belgium,Mid-market,Manufacturing,747
+A00524,France,SMB,Retail,21
+A00525,Germany,SMB,Technology,33
+A00526,France,SMB,Logistics,73
+A00527,UK,Mid-market,Professional Services,660
+A00528,Germany,SMB,Logistics,80
+A00529,Netherlands,Mid-market,Technology,649
+A00530,Germany,Enterprise,Retail,1430
+A00531,UK,Mid-market,Technology,855
+A00532,Belgium,SMB,Logistics,29
+A00533,UK,Mid-market,Professional Services,222
+A00534,UK,SMB,Logistics,89
+A00535,Netherlands,SMB,Manufacturing,27
+A00536,Germany,Mid-market,Retail,582
+A00537,Netherlands,SMB,Logistics,53
+A00538,Netherlands,SMB,Manufacturing,79
+A00539,UK,SMB,Retail,13
+A00540,UK,SMB,Logistics,19
+A00541,Netherlands,SMB,Logistics,47
+A00542,Belgium,Mid-market,Professional Services,525
+A00543,France,Enterprise,Technology,8093
+A00544,Netherlands,SMB,Professional Services,64
+A00545,UK,Mid-market,Retail,233
+A00546,UK,SMB,Professional Services,98
+A00547,France,SMB,Logistics,51
+A00548,Belgium,SMB,Retail,96
+A00549,Germany,SMB,Manufacturing,99
+A00550,Belgium,SMB,Logistics,14
+A00551,France,SMB,Logistics,55
+A00552,UK,SMB,Retail,47
+A00553,Netherlands,Mid-market,Manufacturing,548
+A00554,Netherlands,SMB,Logistics,37
+A00555,UK,SMB,Manufacturing,60
+A00556,Germany,SMB,Manufacturing,54
+A00557,Germany,Mid-market,Technology,267
+A00558,Belgium,SMB,Professional Services,35
+A00559,Netherlands,Mid-market,Technology,232
+A00560,France,SMB,Manufacturing,85
+A00561,Germany,SMB,Retail,70
+A00562,Netherlands,Enterprise,Manufacturing,4487
+A00563,UK,SMB,Manufacturing,45
+A00564,Netherlands,SMB,Manufacturing,17
+A00565,Netherlands,SMB,Manufacturing,36
+A00566,Belgium,Enterprise,Professional Services,9319
+A00567,UK,Mid-market,Manufacturing,128
+A00568,Netherlands,Mid-market,Professional Services,231
+A00569,Belgium,Enterprise,Retail,8614
+A00570,France,SMB,Logistics,56
+A00571,UK,Enterprise,Logistics,1290
+A00572,Netherlands,SMB,Manufacturing,54
+A00573,UK,Mid-market,Retail,774
+A00574,Belgium,SMB,Technology,41
+A00575,UK,SMB,Logistics,44
+A00576,Germany,Enterprise,Professional Services,6681
+A00577,UK,SMB,Manufacturing,63
+A00578,Belgium,Enterprise,Manufacturing,9126
+A00579,Netherlands,SMB,Technology,32
+A00580,UK,Mid-market,Technology,348
+A00581,Belgium,Enterprise,Logistics,2398
+A00582,Germany,SMB,Professional Services,69
+A00583,France,Enterprise,Retail,5800
+A00584,Germany,Mid-market,Manufacturing,412
+A00585,France,Mid-market,Retail,726
+A00586,UK,SMB,Retail,43
+A00587,UK,Mid-market,Manufacturing,275
+A00588,Germany,Mid-market,Professional Services,585
+A00589,UK,SMB,Retail,49
+A00590,France,SMB,Retail,46
+A00591,Belgium,SMB,Professional Services,50
+A00592,Belgium,Enterprise,Logistics,9227
+A00593,France,SMB,Professional Services,29
+A00594,France,Mid-market,Retail,348
+A00595,France,Enterprise,Professional Services,6085
+A00596,UK,SMB,Retail,14
+A00597,Germany,SMB,Manufacturing,23
+A00598,Germany,Mid-market,Logistics,609
+A00599,Germany,SMB,Manufacturing,55
+A00600,Netherlands,Mid-market,Logistics,687
+A00601,Germany,Mid-market,Manufacturing,202
+A00602,Netherlands,Mid-market,Manufacturing,868
+A00603,Netherlands,SMB,Retail,53
+A00604,Belgium,Mid-market,Retail,239
+A00605,Netherlands,Mid-market,Logistics,380
+A00606,France,SMB,Manufacturing,30
+A00607,Belgium,Mid-market,Retail,507
+A00608,Belgium,Enterprise,Retail,5224
+A00609,France,Mid-market,Technology,490
+A00610,Netherlands,SMB,Technology,51
+A00611,UK,SMB,Technology,91
+A00612,UK,SMB,Professional Services,96
+A00613,Belgium,SMB,Professional Services,54
+A00614,Netherlands,SMB,Technology,96
+A00615,Netherlands,Enterprise,Technology,8366
+A00616,Germany,SMB,Manufacturing,83
+A00617,Netherlands,Mid-market,Retail,303
+A00618,UK,SMB,Logistics,49
+A00619,Germany,SMB,Manufacturing,41
+A00620,Germany,SMB,Logistics,18
+A00621,UK,SMB,Technology,16
+A00622,UK,Mid-market,Logistics,660
+A00623,Germany,Enterprise,Professional Services,4786
+A00624,Germany,Enterprise,Manufacturing,8431
+A00625,France,SMB,Technology,70
+A00626,Belgium,Mid-market,Retail,176
+A00627,UK,SMB,Professional Services,85
+A00628,UK,Enterprise,Professional Services,5464
+A00629,UK,SMB,Manufacturing,60
+A00630,Netherlands,SMB,Technology,96
+A00631,Germany,SMB,Logistics,67
+A00632,France,SMB,Logistics,12
+A00633,Netherlands,SMB,Technology,25
+A00634,Germany,Enterprise,Technology,4837
+A00635,Netherlands,Mid-market,Logistics,133
+A00636,UK,Enterprise,Retail,2507
+A00637,Netherlands,SMB,Logistics,81
+A00638,Netherlands,Mid-market,Retail,228
+A00639,Netherlands,SMB,Logistics,25
+A00640,Netherlands,Mid-market,Technology,554
+A00641,France,SMB,Professional Services,18
+A00642,Germany,SMB,Retail,33
+A00643,UK,Mid-market,Logistics,943
+A00644,Germany,SMB,Professional Services,66
+A00645,France,SMB,Professional Services,96
+A00646,Belgium,Mid-market,Professional Services,418
+A00647,Belgium,SMB,Technology,65
+A00648,Belgium,Enterprise,Manufacturing,3147
+A00649,Germany,SMB,Professional Services,44
+A00650,France,Mid-market,Professional Services,257
+A00651,UK,Mid-market,Logistics,849
+A00652,UK,Mid-market,Professional Services,265
+A00653,Belgium,Mid-market,Retail,284
+A00654,Belgium,Enterprise,Retail,5174
+A00655,UK,Mid-market,Retail,486
+A00656,Belgium,SMB,Manufacturing,38
+A00657,UK,SMB,Technology,42
+A00658,Netherlands,Mid-market,Retail,365
+A00659,Germany,SMB,Professional Services,92
+A00660,Netherlands,SMB,Retail,62
+A00661,Netherlands,SMB,Logistics,92
+A00662,France,Mid-market,Technology,988
+A00663,Germany,SMB,Retail,68
+A00664,France,Mid-market,Manufacturing,843
+A00665,France,Mid-market,Retail,199
+A00666,Belgium,Mid-market,Professional Services,954
+A00667,UK,SMB,Manufacturing,53
+A00668,UK,Mid-market,Retail,742
+A00669,Germany,Mid-market,Technology,320
+A00670,Germany,SMB,Retail,18
+A00671,Belgium,Mid-market,Technology,896
+A00672,Netherlands,SMB,Manufacturing,50
+A00673,France,Enterprise,Technology,2245
+A00674,France,SMB,Professional Services,69
+A00675,Netherlands,Mid-market,Logistics,148
+A00676,Belgium,Mid-market,Retail,505
+A00677,Germany,SMB,Technology,73
+A00678,Netherlands,Mid-market,Logistics,748
+A00679,Belgium,SMB,Professional Services,50
+A00680,Netherlands,Mid-market,Logistics,432
+A00681,Belgium,Mid-market,Retail,854
+A00682,Netherlands,SMB,Professional Services,26
+A00683,France,SMB,Manufacturing,16
+A00684,UK,Mid-market,Technology,241
+A00685,Germany,SMB,Logistics,82
+A00686,Belgium,Enterprise,Logistics,5229
+A00687,Belgium,Mid-market,Logistics,133
+A00688,UK,Mid-market,Logistics,251
+A00689,Netherlands,SMB,Retail,12
+A00690,Belgium,Mid-market,Logistics,832
+A00691,UK,Enterprise,Logistics,5151
+A00692,Belgium,SMB,Retail,16
+A00693,Netherlands,SMB,Logistics,29
+A00694,UK,SMB,Logistics,65
+A00695,Netherlands,SMB,Retail,63
+A00696,France,Mid-market,Professional Services,837
+A00697,France,SMB,Retail,12
+A00698,France,Mid-market,Retail,162
+A00699,France,SMB,Professional Services,13
+A00700,Netherlands,SMB,Manufacturing,45
+A00701,France,SMB,Logistics,75
+A00702,UK,Enterprise,Logistics,6967
+A00703,France,Mid-market,Retail,289
+A00704,Germany,SMB,Retail,69
+A00705,UK,Mid-market,Technology,690
+A00706,Netherlands,SMB,Technology,27
+A00707,France,SMB,Logistics,77
+A00708,France,SMB,Professional Services,48
+A00709,France,Enterprise,Manufacturing,1533
+A00710,UK,Mid-market,Professional Services,451
+A00711,France,Mid-market,Technology,792
+A00712,UK,SMB,Retail,72
+A00713,Netherlands,SMB,Retail,34
+A00714,Belgium,Mid-market,Retail,781
+A00715,France,SMB,Retail,45
+A00716,Germany,Enterprise,Logistics,5142
+A00717,Germany,Mid-market,Technology,177
+A00718,Belgium,SMB,Professional Services,99
+A00719,Belgium,Mid-market,Professional Services,854
+A00720,Belgium,Enterprise,Technology,2754
+A00721,Netherlands,SMB,Retail,60
+A00722,France,Mid-market,Retail,802
+A00723,UK,Enterprise,Manufacturing,5541
+A00724,Netherlands,SMB,Professional Services,28
+A00725,France,Enterprise,Retail,9716
+A00726,France,SMB,Manufacturing,34
+A00727,UK,Mid-market,Professional Services,401
+A00728,Germany,Mid-market,Professional Services,434
+A00729,France,Mid-market,Logistics,901
+A00730,Belgium,SMB,Professional Services,55
+A00731,Netherlands,Mid-market,Retail,747
+A00732,UK,SMB,Technology,91
+A00733,UK,SMB,Manufacturing,93
+A00734,Belgium,SMB,Professional Services,87
+A00735,Belgium,Mid-market,Logistics,917
+A00736,Belgium,SMB,Retail,95
+A00737,Belgium,SMB,Logistics,99
+A00738,UK,Enterprise,Technology,6787
+A00739,France,SMB,Professional Services,21
+A00740,France,SMB,Technology,20
+A00741,Belgium,SMB,Retail,81
+A00742,Netherlands,SMB,Technology,38
+A00743,UK,Mid-market,Manufacturing,824
+A00744,Belgium,SMB,Professional Services,94
+A00745,Belgium,SMB,Manufacturing,67
+A00746,Germany,Enterprise,Manufacturing,7878
+A00747,Germany,Mid-market,Professional Services,350
+A00748,France,Mid-market,Professional Services,491
+A00749,Belgium,Enterprise,Professional Services,9686
+A00750,Belgium,Enterprise,Logistics,8351
+A00751,Belgium,SMB,Retail,28
+A00752,UK,Mid-market,Professional Services,942
+A00753,UK,Mid-market,Logistics,549
+A00754,Belgium,SMB,Manufacturing,85
+A00755,Germany,SMB,Technology,56
+A00756,France,SMB,Professional Services,64
+A00757,France,Mid-market,Manufacturing,245
+A00758,Belgium,Mid-market,Manufacturing,404
+A00759,UK,Mid-market,Professional Services,750
+A00760,Germany,SMB,Logistics,85
+A00761,France,SMB,Retail,17
+A00762,Netherlands,SMB,Professional Services,16
+A00763,Belgium,Mid-market,Technology,723
+A00764,France,Enterprise,Professional Services,5023
+A00765,France,Enterprise,Logistics,8637
+A00766,France,Enterprise,Retail,1613
+A00767,Germany,Enterprise,Retail,4144
+A00768,France,Enterprise,Manufacturing,1318
+A00769,Belgium,SMB,Professional Services,73
+A00770,Germany,SMB,Logistics,87
+A00771,Netherlands,SMB,Technology,24
+A00772,Germany,SMB,Retail,39
+A00773,Netherlands,SMB,Manufacturing,86
+A00774,Germany,SMB,Manufacturing,13
+A00775,Belgium,Enterprise,Manufacturing,9568
+A00776,Netherlands,SMB,Logistics,89
+A00777,Belgium,Enterprise,Professional Services,2374
+A00778,Germany,Mid-market,Technology,225
+A00779,UK,Mid-market,Technology,722
+A00780,Belgium,Mid-market,Technology,109
+A00781,Germany,SMB,Professional Services,55
+A00782,France,Mid-market,Technology,159
+A00783,Netherlands,SMB,Manufacturing,57
+A00784,Netherlands,Enterprise,Professional Services,4151
+A00785,UK,SMB,Manufacturing,73
+A00786,UK,SMB,Professional Services,89
+A00787,Netherlands,Mid-market,Technology,539
+A00788,Germany,Mid-market,Retail,677
+A00789,Netherlands,SMB,Retail,64
+A00790,Germany,Mid-market,Manufacturing,986
+A00791,Germany,SMB,Manufacturing,30
+A00792,Germany,Mid-market,Retail,315
+A00793,France,SMB,Logistics,44
+A00794,Netherlands,SMB,Technology,76
+A00795,UK,SMB,Retail,87
+A00796,Belgium,SMB,Logistics,35
+A00797,Belgium,SMB,Retail,19
+A00798,Netherlands,SMB,Manufacturing,64
+A00799,Belgium,SMB,Retail,63
+A00800,UK,SMB,Retail,43
+A00801,Netherlands,Mid-market,Technology,265
+A00802,Belgium,SMB,Manufacturing,86
+A00803,Germany,Mid-market,Retail,861
+A00804,Belgium,Enterprise,Technology,7727
+A00805,France,SMB,Logistics,62
+A00806,UK,Enterprise,Manufacturing,3352
+A00807,Netherlands,SMB,Professional Services,46
+A00808,Germany,SMB,Retail,16
+A00809,Germany,Mid-market,Professional Services,324
+A00810,Germany,Mid-market,Technology,505
+A00811,Germany,Mid-market,Logistics,493
+A00812,Germany,SMB,Professional Services,17
+A00813,Netherlands,Mid-market,Technology,961
+A00814,Belgium,SMB,Manufacturing,34
+A00815,France,SMB,Logistics,55
+A00816,UK,SMB,Logistics,51
+A00817,Belgium,Enterprise,Retail,5225
+A00818,Netherlands,SMB,Logistics,86
+A00819,Netherlands,Mid-market,Professional Services,771
+A00820,France,Mid-market,Professional Services,880
+A00821,France,Mid-market,Retail,441
+A00822,Germany,Mid-market,Retail,338
+A00823,Belgium,Enterprise,Technology,4846
+A00824,France,SMB,Logistics,60
+A00825,Belgium,SMB,Technology,40
+A00826,Netherlands,Mid-market,Professional Services,514
+A00827,UK,SMB,Logistics,23
+A00828,Germany,SMB,Logistics,62
+A00829,France,SMB,Professional Services,74
+A00830,France,SMB,Manufacturing,57
+A00831,UK,SMB,Manufacturing,88
+A00832,Germany,SMB,Technology,99
+A00833,Germany,Enterprise,Retail,9150
+A00834,Germany,SMB,Retail,18
+A00835,Germany,Enterprise,Logistics,8927
+A00836,Netherlands,Enterprise,Manufacturing,4003
+A00837,Netherlands,SMB,Professional Services,50
+A00838,Germany,Mid-market,Logistics,470
+A00839,France,Mid-market,Logistics,355
+A00840,Germany,Mid-market,Logistics,889
+A00841,Germany,SMB,Professional Services,67
+A00842,Belgium,SMB,Technology,97
+A00843,Germany,SMB,Professional Services,95
+A00844,UK,Mid-market,Manufacturing,477
+A00845,Belgium,Enterprise,Retail,7543
+A00846,Netherlands,Mid-market,Retail,552
+A00847,Germany,Mid-market,Professional Services,545
+A00848,Netherlands,Enterprise,Manufacturing,7656
+A00849,Germany,Mid-market,Logistics,719
+A00850,Germany,SMB,Technology,92
+A00851,Netherlands,Enterprise,Manufacturing,7952
+A00852,Netherlands,SMB,Technology,65
+A00853,France,SMB,Technology,92
+A00854,Belgium,SMB,Professional Services,19
+A00855,Germany,Enterprise,Retail,7868
+A00856,UK,SMB,Manufacturing,45
+A00857,Germany,SMB,Logistics,48
+A00858,UK,SMB,Technology,80
+A00859,Germany,SMB,Technology,34
+A00860,France,SMB,Logistics,89
+A00861,Belgium,Mid-market,Technology,549
+A00862,Netherlands,Enterprise,Retail,4141
+A00863,UK,SMB,Logistics,39
+A00864,Germany,SMB,Retail,47
+A00865,France,SMB,Retail,94
+A00866,Belgium,SMB,Logistics,19
+A00867,Belgium,Mid-market,Retail,557
+A00868,Netherlands,Mid-market,Technology,851
+A00869,UK,Mid-market,Logistics,524
+A00870,Belgium,SMB,Professional Services,60
+A00871,UK,Mid-market,Professional Services,413
+A00872,France,SMB,Retail,22
+A00873,Belgium,SMB,Professional Services,67
+A00874,France,Enterprise,Retail,9279
+A00875,UK,Mid-market,Technology,568
+A00876,UK,Enterprise,Professional Services,4888
+A00877,UK,Enterprise,Retail,2161
+A00878,France,Mid-market,Manufacturing,950
+A00879,Belgium,Enterprise,Manufacturing,8822
+A00880,Germany,SMB,Logistics,91
+A00881,France,SMB,Manufacturing,42
+A00882,Belgium,SMB,Retail,66
+A00883,Netherlands,SMB,Logistics,48
+A00884,Belgium,SMB,Logistics,31
+A00885,Netherlands,SMB,Manufacturing,28
+A00886,France,Mid-market,Logistics,445
+A00887,France,Mid-market,Technology,598
+A00888,France,Mid-market,Professional Services,209
+A00889,France,SMB,Logistics,73
+A00890,France,Mid-market,Manufacturing,511
+A00891,France,SMB,Manufacturing,89
+A00892,France,SMB,Professional Services,35
+A00893,France,SMB,Manufacturing,14
+A00894,Belgium,SMB,Manufacturing,38
+A00895,France,SMB,Professional Services,97
+A00896,Belgium,Mid-market,Professional Services,389
+A00897,UK,Mid-market,Technology,733
+A00898,UK,Mid-market,Manufacturing,858
+A00899,Netherlands,SMB,Technology,35
+A00900,Belgium,Mid-market,Professional Services,678
+A00901,Germany,Mid-market,Technology,284
+A00902,Netherlands,SMB,Logistics,42
+A00903,Belgium,Mid-market,Technology,366
+A00904,Netherlands,SMB,Manufacturing,70
+A00905,UK,SMB,Technology,88
+A00906,Belgium,SMB,Technology,32
+A00907,UK,SMB,Retail,36
+A00908,Belgium,SMB,Professional Services,83
+A00909,UK,SMB,Retail,51
+A00910,Netherlands,SMB,Retail,56
+A00911,UK,Enterprise,Manufacturing,7351
+A00912,Netherlands,SMB,Retail,22
+A00913,Germany,SMB,Logistics,88
+A00914,Netherlands,SMB,Retail,42
+A00915,France,Enterprise,Technology,6927
+A00916,Belgium,Mid-market,Logistics,488
+A00917,Germany,Enterprise,Manufacturing,7777
+A00918,UK,SMB,Logistics,65
+A00919,Belgium,SMB,Technology,25
+A00920,Belgium,Mid-market,Technology,269
+A00921,UK,SMB,Professional Services,88
+A00922,France,Mid-market,Logistics,567
+A00923,Germany,Enterprise,Technology,3481
+A00924,UK,SMB,Manufacturing,22
+A00925,France,Enterprise,Retail,2155
+A00926,Belgium,Mid-market,Retail,927
+A00927,Germany,SMB,Professional Services,97
+A00928,Germany,SMB,Logistics,45
+A00929,Netherlands,SMB,Retail,28
+A00930,Germany,Mid-market,Manufacturing,476
+A00931,Netherlands,SMB,Manufacturing,22
+A00932,Belgium,SMB,Logistics,59
+A00933,Netherlands,Mid-market,Manufacturing,663
+A00934,Belgium,SMB,Manufacturing,98
+A00935,UK,SMB,Technology,38
+A00936,Belgium,Mid-market,Technology,278
+A00937,France,SMB,Manufacturing,22
+A00938,Netherlands,SMB,Technology,43
+A00939,UK,SMB,Professional Services,64
+A00940,Netherlands,SMB,Technology,15
+A00941,Belgium,SMB,Professional Services,78
+A00942,Belgium,Mid-market,Manufacturing,514
+A00943,Netherlands,Enterprise,Retail,8138
+A00944,Belgium,SMB,Logistics,51
+A00945,Netherlands,Enterprise,Logistics,2399
+A00946,Germany,Mid-market,Manufacturing,119
+A00947,UK,Mid-market,Manufacturing,601
+A00948,UK,Mid-market,Logistics,585
+A00949,Germany,Mid-market,Retail,832
+A00950,UK,Mid-market,Professional Services,889
+A00951,UK,SMB,Logistics,24
+A00952,Belgium,Mid-market,Manufacturing,383
+A00953,Netherlands,SMB,Technology,28
+A00954,Germany,SMB,Professional Services,19
+A00955,Belgium,Mid-market,Technology,102
+A00956,UK,SMB,Logistics,17
+A00957,UK,SMB,Retail,57
+A00958,France,SMB,Logistics,23
+A00959,Germany,SMB,Technology,27
+A00960,UK,Mid-market,Manufacturing,206
+A00961,Germany,Mid-market,Technology,751
+A00962,Germany,SMB,Professional Services,67
+A00963,UK,SMB,Technology,96
+A00964,France,SMB,Logistics,20
+A00965,Germany,SMB,Professional Services,28
+A00966,Netherlands,Mid-market,Technology,510
+A00967,France,Mid-market,Technology,684
+A00968,UK,SMB,Manufacturing,21
+A00969,France,SMB,Technology,29
+A00970,Belgium,Enterprise,Professional Services,4793
+A00971,Germany,Mid-market,Retail,116
+A00972,Belgium,SMB,Professional Services,45
+A00973,Belgium,SMB,Logistics,78
+A00974,Belgium,SMB,Technology,57
+A00975,Belgium,Enterprise,Professional Services,4906
+A00976,France,SMB,Manufacturing,53
+A00977,Germany,SMB,Professional Services,95
+A00978,Belgium,Enterprise,Logistics,5683
+A00979,UK,Mid-market,Retail,580
+A00980,UK,SMB,Retail,93
+A00981,Germany,SMB,Retail,24
+A00982,Belgium,SMB,Logistics,18
+A00983,Netherlands,Mid-market,Logistics,504
+A00984,France,SMB,Manufacturing,38
+A00985,France,Enterprise,Technology,2826
+A00986,Germany,Enterprise,Logistics,2075
+A00987,UK,Mid-market,Logistics,890
+A00988,UK,Mid-market,Technology,652
+A00989,Netherlands,SMB,Technology,72
+A00990,Germany,SMB,Retail,20
+A00991,Germany,Mid-market,Technology,407
+A00992,UK,SMB,Logistics,65
+A00993,France,SMB,Retail,57
+A00994,Belgium,SMB,Professional Services,72
+A00995,UK,SMB,Technology,70
+A00996,Belgium,SMB,Retail,47
+A00997,Netherlands,Mid-market,Technology,804
+A00998,Netherlands,Mid-market,Retail,333
+A00999,Germany,Mid-market,Retail,172
+A01000,Germany,Mid-market,Manufacturing,922
+A01001,Belgium,SMB,Retail,12
+A01002,Netherlands,Mid-market,Professional Services,355
+A01003,Germany,SMB,Technology,20
+A01004,Germany,SMB,Technology,30
+A01005,Netherlands,Enterprise,Technology,4554
+A01006,Netherlands,SMB,Logistics,21
+A01007,Netherlands,SMB,Technology,52
+A01008,France,SMB,Technology,93
+A01009,France,SMB,Logistics,22
+A01010,France,SMB,Professional Services,93
+A01011,France,Mid-market,Professional Services,470
+A01012,Belgium,Enterprise,Technology,6332
+A01013,UK,SMB,Professional Services,49
+A01014,France,Mid-market,Logistics,384
+A01015,Belgium,SMB,Retail,19
+A01016,Belgium,Mid-market,Logistics,634
+A01017,Belgium,SMB,Retail,92
+A01018,Netherlands,SMB,Manufacturing,56
+A01019,UK,SMB,Manufacturing,63
+A01020,Netherlands,Mid-market,Retail,679
+A01021,France,Mid-market,Manufacturing,449
+A01022,Belgium,Mid-market,Manufacturing,208
+A01023,France,Mid-market,Technology,556
+A01024,Germany,SMB,Logistics,88
+A01025,UK,SMB,Technology,38
+A01026,Netherlands,SMB,Manufacturing,88
+A01027,Germany,SMB,Retail,86
+A01028,UK,SMB,Manufacturing,32
+A01029,Belgium,SMB,Retail,61
+A01030,Netherlands,SMB,Logistics,77
+A01031,Belgium,Mid-market,Technology,545
+A01032,UK,SMB,Professional Services,72
+A01033,Netherlands,Mid-market,Logistics,919
+A01034,France,Mid-market,Technology,664
+A01035,France,SMB,Logistics,85
+A01036,Netherlands,SMB,Professional Services,82
+A01037,Germany,Mid-market,Logistics,831
+A01038,Netherlands,Mid-market,Professional Services,867
+A01039,Netherlands,SMB,Retail,30
+A01040,France,SMB,Professional Services,11
+A01041,France,Mid-market,Manufacturing,237
+A01042,Germany,Mid-market,Technology,324
+A01043,Germany,SMB,Retail,72
+A01044,Netherlands,SMB,Retail,55
+A01045,Belgium,Enterprise,Logistics,5217
+A01046,Germany,SMB,Retail,10
+A01047,UK,Enterprise,Technology,7153
+A01048,France,SMB,Manufacturing,42
+A01049,UK,SMB,Professional Services,78
+A01050,Belgium,SMB,Technology,20
+A01051,Germany,SMB,Retail,36
+A01052,Belgium,Enterprise,Manufacturing,1492
+A01053,Germany,SMB,Technology,35
+A01054,Netherlands,Enterprise,Logistics,9310
+A01055,Germany,SMB,Logistics,54
+A01056,Germany,Enterprise,Technology,4956
+A01057,Netherlands,Enterprise,Professional Services,3461
+A01058,Netherlands,Mid-market,Retail,338
+A01059,UK,SMB,Manufacturing,70
+A01060,France,Mid-market,Retail,986
+A01061,France,Mid-market,Professional Services,772
+A01062,UK,Enterprise,Professional Services,7632
+A01063,Germany,SMB,Manufacturing,52
+A01064,France,SMB,Logistics,18
+A01065,UK,SMB,Retail,75
+A01066,Belgium,Mid-market,Professional Services,827
+A01067,Germany,Enterprise,Retail,5593
+A01068,Germany,SMB,Retail,18
+A01069,Netherlands,Mid-market,Technology,741
+A01070,Netherlands,Enterprise,Professional Services,9289
+A01071,Netherlands,SMB,Manufacturing,30
+A01072,Belgium,SMB,Logistics,24
+A01073,Belgium,Mid-market,Retail,764
+A01074,France,Mid-market,Retail,398
+A01075,Belgium,SMB,Technology,74
+A01076,Netherlands,Mid-market,Professional Services,732
+A01077,Germany,Mid-market,Professional Services,339
+A01078,Germany,Enterprise,Professional Services,1380
+A01079,UK,Enterprise,Logistics,6003
+A01080,Belgium,Mid-market,Logistics,466
+A01081,UK,SMB,Technology,86
+A01082,Germany,SMB,Manufacturing,42
+A01083,UK,SMB,Logistics,32
+A01084,Netherlands,SMB,Professional Services,87
+A01085,Germany,Mid-market,Professional Services,762
+A01086,France,SMB,Technology,65
+A01087,Netherlands,SMB,Professional Services,95
+A01088,UK,SMB,Technology,80
+A01089,UK,SMB,Retail,87
+A01090,France,SMB,Retail,81
+A01091,Germany,Mid-market,Professional Services,461
+A01092,Netherlands,Mid-market,Manufacturing,156
+A01093,Belgium,SMB,Professional Services,64
+A01094,France,Enterprise,Retail,7884
+A01095,Belgium,Enterprise,Professional Services,9925
+A01096,Belgium,SMB,Professional Services,71
+A01097,Netherlands,Mid-market,Professional Services,611
+A01098,Netherlands,SMB,Retail,61
+A01099,Belgium,SMB,Logistics,20
+A01100,Netherlands,Mid-market,Professional Services,106
+A01101,UK,SMB,Manufacturing,14
+A01102,Netherlands,Enterprise,Professional Services,9143
+A01103,Belgium,Enterprise,Retail,8112
+A01104,UK,Mid-market,Professional Services,334
+A01105,France,Mid-market,Manufacturing,481
+A01106,Netherlands,Mid-market,Manufacturing,535
+A01107,UK,Enterprise,Technology,3221
+A01108,Netherlands,SMB,Retail,48
+A01109,France,SMB,Manufacturing,41
+A01110,UK,Mid-market,Manufacturing,725
+A01111,Belgium,SMB,Professional Services,78
+A01112,Netherlands,SMB,Logistics,18
+A01113,UK,SMB,Logistics,51
+A01114,Netherlands,Mid-market,Professional Services,992
+A01115,Belgium,SMB,Professional Services,88
+A01116,Belgium,SMB,Technology,81
+A01117,Germany,SMB,Logistics,76
+A01118,France,SMB,Professional Services,10
+A01119,Netherlands,Enterprise,Technology,9766
+A01120,UK,SMB,Manufacturing,76
+A01121,Germany,Mid-market,Technology,899
+A01122,Germany,Mid-market,Technology,918
+A01123,France,SMB,Manufacturing,32
+A01124,Belgium,Mid-market,Manufacturing,112
+A01125,France,Mid-market,Retail,693
+A01126,France,Mid-market,Professional Services,513
+A01127,France,SMB,Logistics,11
+A01128,UK,SMB,Retail,34
+A01129,Germany,Enterprise,Manufacturing,9919
+A01130,UK,Mid-market,Manufacturing,427
+A01131,Belgium,Enterprise,Logistics,3349
+A01132,UK,Enterprise,Manufacturing,6890
+A01133,UK,SMB,Retail,69
+A01134,Belgium,Mid-market,Retail,398
+A01135,Germany,SMB,Professional Services,86
+A01136,Belgium,Mid-market,Logistics,622
+A01137,Belgium,SMB,Manufacturing,24
+A01138,Germany,SMB,Professional Services,39
+A01139,Belgium,Mid-market,Manufacturing,863
+A01140,Germany,Mid-market,Professional Services,180
+A01141,France,Mid-market,Retail,111
+A01142,Belgium,SMB,Logistics,69
+A01143,Netherlands,SMB,Professional Services,49
+A01144,Germany,Enterprise,Manufacturing,3275
+A01145,Belgium,SMB,Logistics,52
+A01146,France,SMB,Logistics,26
+A01147,UK,Mid-market,Logistics,436
+A01148,Netherlands,SMB,Professional Services,31
+A01149,Belgium,Mid-market,Technology,627
+A01150,UK,SMB,Manufacturing,70
+A01151,UK,Mid-market,Retail,923
+A01152,Netherlands,Enterprise,Technology,1609
+A01153,UK,Enterprise,Manufacturing,3942
+A01154,Germany,Mid-market,Manufacturing,337
+A01155,Germany,SMB,Manufacturing,62
+A01156,Germany,Mid-market,Retail,579
+A01157,Belgium,Mid-market,Logistics,889
+A01158,Belgium,Mid-market,Technology,927
+A01159,France,Mid-market,Technology,795
+A01160,Netherlands,Mid-market,Logistics,279
+A01161,UK,Mid-market,Manufacturing,136
+A01162,Germany,Mid-market,Technology,909
+A01163,Netherlands,SMB,Professional Services,94
+A01164,France,SMB,Retail,32
+A01165,France,Mid-market,Logistics,141
+A01166,Belgium,SMB,Professional Services,71
+A01167,UK,Enterprise,Technology,6298
+A01168,Netherlands,Mid-market,Professional Services,899
+A01169,Germany,SMB,Logistics,61
+A01170,France,Mid-market,Logistics,784
+A01171,Belgium,Mid-market,Retail,807
+A01172,Belgium,Mid-market,Professional Services,108
+A01173,Germany,SMB,Logistics,23
+A01174,Belgium,Enterprise,Professional Services,8020
+A01175,UK,SMB,Logistics,26
+A01176,France,Mid-market,Logistics,285
+A01177,UK,SMB,Manufacturing,77
+A01178,Belgium,Mid-market,Manufacturing,284
+A01179,Germany,Mid-market,Logistics,234
+A01180,Germany,Mid-market,Technology,112
+A01181,Belgium,SMB,Logistics,52
+A01182,Germany,Mid-market,Retail,673
+A01183,Germany,Mid-market,Technology,758
+A01184,Germany,SMB,Technology,91
+A01185,Belgium,Enterprise,Professional Services,6861
+A01186,Germany,Mid-market,Technology,780
+A01187,Belgium,Enterprise,Retail,2895
+A01188,UK,Enterprise,Manufacturing,4063
+A01189,UK,Enterprise,Logistics,3735
+A01190,UK,Mid-market,Retail,158
+A01191,Netherlands,Mid-market,Technology,972
+A01192,France,SMB,Manufacturing,31
+A01193,Germany,Mid-market,Manufacturing,503
+A01194,UK,Mid-market,Professional Services,421
+A01195,Belgium,Mid-market,Professional Services,140
+A01196,Germany,Enterprise,Logistics,9130
+A01197,France,SMB,Technology,29
+A01198,Belgium,SMB,Logistics,19
+A01199,France,SMB,Technology,40
+A01200,France,SMB,Retail,22
+A01201,Netherlands,SMB,Technology,99
+A01202,France,SMB,Professional Services,27
+A01203,Germany,Mid-market,Manufacturing,372
+A01204,UK,SMB,Logistics,34
+A01205,UK,SMB,Professional Services,12
+A01206,Belgium,SMB,Manufacturing,11
+A01207,Netherlands,SMB,Retail,56
+A01208,UK,SMB,Technology,30
+A01209,Germany,Mid-market,Logistics,175
+A01210,France,Mid-market,Retail,362
+A01211,UK,SMB,Manufacturing,34
+A01212,UK,Mid-market,Logistics,481
+A01213,Netherlands,SMB,Manufacturing,99
+A01214,Germany,SMB,Logistics,37
+A01215,Belgium,Enterprise,Logistics,7341
+A01216,France,Mid-market,Retail,791
+A01217,Germany,Enterprise,Technology,1455
+A01218,France,SMB,Retail,55
+A01219,UK,SMB,Logistics,50
+A01220,Germany,SMB,Logistics,55
+A01221,Belgium,SMB,Manufacturing,25
+A01222,Belgium,Enterprise,Logistics,5185
+A01223,UK,SMB,Manufacturing,21
+A01224,Germany,Enterprise,Manufacturing,9512
+A01225,Germany,Enterprise,Manufacturing,6283
+A01226,France,Mid-market,Logistics,131
+A01227,France,SMB,Professional Services,55
+A01228,France,SMB,Logistics,93
+A01229,Belgium,SMB,Logistics,76
+A01230,Belgium,Mid-market,Professional Services,345
+A01231,Germany,SMB,Logistics,90
+A01232,Belgium,Enterprise,Manufacturing,2669
+A01233,Germany,Mid-market,Technology,322
+A01234,France,SMB,Manufacturing,23
+A01235,Netherlands,Mid-market,Professional Services,930
+A01236,Germany,SMB,Manufacturing,74
+A01237,UK,Enterprise,Retail,5661
+A01238,France,SMB,Professional Services,70
+A01239,Belgium,Enterprise,Logistics,3329
+A01240,Netherlands,Mid-market,Logistics,163
+A01241,Belgium,Enterprise,Technology,8612
+A01242,Germany,SMB,Manufacturing,96
+A01243,Belgium,Mid-market,Manufacturing,131
+A01244,UK,SMB,Manufacturing,14
+A01245,France,Mid-market,Manufacturing,603
+A01246,Netherlands,SMB,Technology,13
+A01247,France,SMB,Manufacturing,74
+A01248,Netherlands,SMB,Manufacturing,95
+A01249,France,SMB,Logistics,35
+A01250,Netherlands,SMB,Retail,36
+A01251,Belgium,Mid-market,Professional Services,877
+A01252,Germany,SMB,Retail,42
+A01253,Germany,Mid-market,Manufacturing,316
+A01254,Netherlands,SMB,Retail,17
+A01255,UK,Mid-market,Manufacturing,855
+A01256,UK,Mid-market,Manufacturing,933
+A01257,UK,SMB,Manufacturing,17
+A01258,Netherlands,Mid-market,Manufacturing,822
+A01259,Germany,Enterprise,Professional Services,2439
+A01260,UK,Mid-market,Logistics,224
+A01261,France,SMB,Professional Services,44
+A01262,Netherlands,SMB,Manufacturing,49
+A01263,Netherlands,Mid-market,Retail,868
+A01264,Germany,SMB,Logistics,72
+A01265,UK,Mid-market,Retail,230
+A01266,Netherlands,SMB,Manufacturing,62
+A01267,UK,Mid-market,Logistics,887
+A01268,Belgium,SMB,Logistics,69
+A01269,UK,SMB,Professional Services,30
+A01270,UK,Enterprise,Retail,2159
+A01271,Germany,Enterprise,Manufacturing,5072
+A01272,UK,Enterprise,Technology,5249
+A01273,Netherlands,Enterprise,Technology,4174
+A01274,Germany,SMB,Professional Services,19
+A01275,Germany,SMB,Technology,20
+A01276,Netherlands,SMB,Manufacturing,57
+A01277,Netherlands,SMB,Professional Services,94
+A01278,Netherlands,SMB,Retail,63
+A01279,Netherlands,Enterprise,Professional Services,4943
+A01280,Germany,SMB,Retail,93
+A01281,Netherlands,SMB,Professional Services,72
+A01282,Netherlands,SMB,Logistics,74
+A01283,UK,SMB,Retail,61
+A01284,Netherlands,SMB,Logistics,78
+A01285,Netherlands,Mid-market,Manufacturing,551
+A01286,Netherlands,SMB,Technology,65
+A01287,Netherlands,Mid-market,Professional Services,654
+A01288,France,Enterprise,Technology,7773
+A01289,UK,Mid-market,Logistics,908
+A01290,Belgium,Mid-market,Retail,364
+A01291,France,SMB,Technology,72
+A01292,Netherlands,SMB,Retail,12
+A01293,Belgium,SMB,Professional Services,57
+A01294,Netherlands,Enterprise,Professional Services,9088
+A01295,Belgium,Mid-market,Technology,680
+A01296,France,SMB,Retail,34
+A01297,UK,SMB,Retail,64
+A01298,Germany,Mid-market,Technology,421
+A01299,Belgium,Mid-market,Manufacturing,489
+A01300,France,Mid-market,Retail,305
+A01301,France,Enterprise,Manufacturing,6622
+A01302,UK,Mid-market,Logistics,278
+A01303,Belgium,Mid-market,Logistics,499
+A01304,France,SMB,Manufacturing,94
+A01305,France,SMB,Manufacturing,78
+A01306,Belgium,Enterprise,Technology,4729
+A01307,Germany,Mid-market,Logistics,972
+A01308,Netherlands,SMB,Retail,11
+A01309,France,Mid-market,Professional Services,963
+A01310,Netherlands,SMB,Logistics,41
+A01311,Netherlands,Mid-market,Logistics,838
+A01312,France,SMB,Professional Services,95
+A01313,Belgium,Mid-market,Manufacturing,641
+A01314,Belgium,Mid-market,Professional Services,649
+A01315,Germany,SMB,Manufacturing,77
+A01316,France,SMB,Professional Services,31
+A01317,Netherlands,Mid-market,Technology,260
+A01318,Belgium,SMB,Logistics,40
+A01319,Germany,SMB,Logistics,53
+A01320,Belgium,Mid-market,Technology,768
+A01321,UK,SMB,Manufacturing,33
+A01322,Belgium,SMB,Manufacturing,60
+A01323,Germany,SMB,Technology,10
+A01324,UK,Enterprise,Technology,1278
+A01325,Belgium,SMB,Technology,97
+A01326,Belgium,SMB,Retail,86
+A01327,UK,SMB,Retail,87
+A01328,UK,SMB,Logistics,39
+A01329,Netherlands,SMB,Professional Services,56
+A01330,UK,SMB,Logistics,70
+A01331,Belgium,SMB,Retail,32
+A01332,Germany,SMB,Retail,77
+A01333,Germany,Enterprise,Logistics,7236
+A01334,Belgium,SMB,Professional Services,46
+A01335,Germany,SMB,Professional Services,49
+A01336,France,Enterprise,Technology,3766
+A01337,Belgium,Enterprise,Retail,8230
+A01338,Belgium,Mid-market,Technology,988
+A01339,UK,SMB,Retail,99
+A01340,Netherlands,SMB,Manufacturing,79
+A01341,Germany,SMB,Retail,41
+A01342,UK,SMB,Logistics,80
+A01343,France,SMB,Logistics,31
+A01344,Germany,Mid-market,Logistics,906
+A01345,Germany,SMB,Logistics,34
+A01346,Germany,Mid-market,Logistics,462
+A01347,France,SMB,Manufacturing,18
+A01348,Germany,SMB,Technology,17
+A01349,Belgium,Mid-market,Technology,454
+A01350,France,Enterprise,Retail,5951
+A01351,Belgium,SMB,Manufacturing,11
+A01352,Netherlands,Mid-market,Logistics,861
+A01353,Belgium,SMB,Logistics,20
+A01354,UK,SMB,Manufacturing,99
+A01355,Netherlands,Mid-market,Logistics,344
+A01356,Germany,SMB,Manufacturing,44
+A01357,Belgium,SMB,Technology,24
+A01358,Belgium,SMB,Technology,84
+A01359,Belgium,SMB,Retail,75
+A01360,France,SMB,Logistics,17
+A01361,Belgium,SMB,Manufacturing,19
+A01362,Belgium,Enterprise,Retail,6482
+A01363,Netherlands,Mid-market,Logistics,879
+A01364,Belgium,SMB,Technology,19
+A01365,France,SMB,Technology,29
+A01366,Netherlands,Mid-market,Manufacturing,590
+A01367,France,SMB,Logistics,19
+A01368,France,Mid-market,Retail,374
+A01369,Netherlands,Mid-market,Professional Services,109
+A01370,UK,SMB,Professional Services,54
+A01371,Germany,SMB,Logistics,74
+A01372,Germany,SMB,Technology,47
+A01373,France,SMB,Manufacturing,33
+A01374,UK,SMB,Manufacturing,48
+A01375,Belgium,Enterprise,Logistics,5585
+A01376,Belgium,SMB,Retail,24
+A01377,Germany,Mid-market,Technology,200
+A01378,UK,Mid-market,Manufacturing,263
+A01379,UK,SMB,Manufacturing,98
+A01380,France,SMB,Logistics,75
+A01381,France,SMB,Retail,21
+A01382,Netherlands,Mid-market,Logistics,371
+A01383,Belgium,SMB,Technology,47
+A01384,UK,Mid-market,Technology,263
+A01385,France,Enterprise,Professional Services,8664
+A01386,France,Mid-market,Retail,946
+A01387,France,Enterprise,Technology,3203
+A01388,Netherlands,Mid-market,Technology,114
+A01389,Belgium,Enterprise,Logistics,3402
+A01390,Belgium,Mid-market,Professional Services,624
+A01391,UK,Mid-market,Logistics,827
+A01392,UK,Mid-market,Professional Services,405
+A01393,France,Enterprise,Retail,3460
+A01394,UK,SMB,Manufacturing,32
+A01395,France,Mid-market,Manufacturing,102
+A01396,Belgium,SMB,Technology,11
+A01397,Belgium,Enterprise,Technology,4851
+A01398,UK,SMB,Professional Services,65
+A01399,Belgium,Mid-market,Professional Services,111
+A01400,Netherlands,Mid-market,Technology,280
+A01401,Netherlands,Enterprise,Manufacturing,9188
+A01402,France,SMB,Professional Services,99
+A01403,France,Mid-market,Professional Services,677
+A01404,Belgium,Mid-market,Logistics,569
+A01405,France,Enterprise,Professional Services,6247
+A01406,France,Enterprise,Manufacturing,4334
+A01407,UK,Mid-market,Professional Services,281
+A01408,Germany,Mid-market,Technology,438
+A01409,France,SMB,Manufacturing,72
+A01410,France,Enterprise,Technology,6963
+A01411,France,SMB,Logistics,70
+A01412,UK,Mid-market,Technology,647
+A01413,UK,Mid-market,Retail,154
+A01414,France,SMB,Professional Services,66
+A01415,France,SMB,Manufacturing,89
+A01416,France,SMB,Logistics,68
+A01417,Netherlands,Enterprise,Retail,6214
+A01418,France,SMB,Logistics,30
+A01419,Germany,SMB,Manufacturing,81
+A01420,Netherlands,Mid-market,Logistics,506
+A01421,Netherlands,SMB,Technology,33
+A01422,France,Enterprise,Retail,5408
+A01423,Netherlands,SMB,Professional Services,20
+A01424,Belgium,SMB,Retail,93
+A01425,France,SMB,Logistics,73
+A01426,Germany,SMB,Technology,39
+A01427,Belgium,SMB,Professional Services,81
+A01428,France,Mid-market,Manufacturing,148
+A01429,Belgium,SMB,Technology,44
+A01430,Belgium,SMB,Technology,68
+A01431,Netherlands,SMB,Technology,12
+A01432,Germany,SMB,Logistics,73
+A01433,France,Enterprise,Professional Services,8364
+A01434,UK,SMB,Technology,63
+A01435,Netherlands,Enterprise,Professional Services,2854
+A01436,Netherlands,SMB,Technology,77
+A01437,UK,SMB,Manufacturing,40
+A01438,UK,SMB,Logistics,76
+A01439,Netherlands,SMB,Professional Services,66
+A01440,France,Mid-market,Retail,184
+A01441,Belgium,SMB,Logistics,18
+A01442,Netherlands,SMB,Logistics,11
+A01443,Germany,Mid-market,Professional Services,164
+A01444,Germany,Mid-market,Retail,369
+A01445,Belgium,Enterprise,Logistics,1231
+A01446,Germany,Enterprise,Manufacturing,9446
+A01447,France,Mid-market,Retail,924
+A01448,Germany,Mid-market,Manufacturing,255
+A01449,Belgium,Mid-market,Retail,380
+A01450,Netherlands,SMB,Technology,76
+A01451,Germany,Mid-market,Technology,694
+A01452,Germany,SMB,Technology,62
+A01453,UK,Mid-market,Retail,990
+A01454,UK,Enterprise,Retail,6668
+A01455,France,SMB,Manufacturing,70
+A01456,Netherlands,Mid-market,Professional Services,551
+A01457,Belgium,Enterprise,Technology,5725
+A01458,France,SMB,Professional Services,36
+A01459,UK,Mid-market,Professional Services,568
+A01460,Germany,Enterprise,Manufacturing,9263
+A01461,UK,Enterprise,Retail,4392
+A01462,UK,SMB,Technology,21
+A01463,Germany,SMB,Technology,63
+A01464,Belgium,Mid-market,Technology,806
+A01465,Germany,SMB,Manufacturing,96
+A01466,Germany,SMB,Retail,58
+A01467,Germany,SMB,Technology,80
+A01468,Belgium,SMB,Technology,32
+A01469,Germany,Mid-market,Technology,481
+A01470,Belgium,Mid-market,Manufacturing,477
+A01471,France,Mid-market,Manufacturing,399
+A01472,Belgium,Mid-market,Manufacturing,744
+A01473,UK,SMB,Technology,89
+A01474,Netherlands,SMB,Technology,39
+A01475,UK,SMB,Technology,22
+A01476,Netherlands,SMB,Manufacturing,84
+A01477,France,SMB,Manufacturing,86
+A01478,Germany,SMB,Logistics,94
+A01479,Belgium,SMB,Technology,32
+A01480,Belgium,SMB,Logistics,74
+A01481,UK,Mid-market,Professional Services,744
+A01482,France,Mid-market,Technology,811
+A01483,UK,Enterprise,Manufacturing,8255
+A01484,Germany,Mid-market,Retail,957
+A01485,Germany,Mid-market,Technology,529
+A01486,Germany,SMB,Professional Services,16
+A01487,France,Mid-market,Retail,273
+A01488,Belgium,SMB,Manufacturing,89
+A01489,UK,SMB,Technology,86
+A01490,Germany,SMB,Logistics,10
+A01491,Germany,SMB,Manufacturing,43
+A01492,UK,SMB,Manufacturing,32
+A01493,France,Mid-market,Technology,388
+A01494,Germany,Mid-market,Manufacturing,674
+A01495,UK,Mid-market,Professional Services,559
+A01496,France,Mid-market,Manufacturing,532
+A01497,UK,Mid-market,Logistics,491
+A01498,UK,SMB,Professional Services,67
+A01499,UK,Mid-market,Manufacturing,714
+A01500,France,Mid-market,Technology,139
+A01501,Belgium,SMB,Technology,22
+A01502,UK,SMB,Professional Services,40
+A01503,Germany,Enterprise,Logistics,4921
+A01504,Netherlands,Mid-market,Technology,996
+A01505,Germany,SMB,Retail,90
+A01506,Belgium,Mid-market,Retail,683
+A01507,France,SMB,Retail,13
+A01508,Netherlands,SMB,Manufacturing,19
+A01509,France,SMB,Professional Services,51
+A01510,Netherlands,SMB,Manufacturing,62
+A01511,France,Mid-market,Technology,694
+A01512,France,SMB,Technology,22
+A01513,Belgium,Mid-market,Technology,898
+A01514,France,SMB,Logistics,54
+A01515,France,Mid-market,Logistics,634
+A01516,Belgium,Mid-market,Professional Services,135
+A01517,Belgium,Mid-market,Logistics,842
+A01518,UK,Mid-market,Technology,588
+A01519,Germany,Enterprise,Professional Services,3004
+A01520,France,SMB,Logistics,38
+A01521,Germany,Mid-market,Professional Services,417
+A01522,France,Mid-market,Manufacturing,124
+A01523,Netherlands,SMB,Professional Services,94
+A01524,France,SMB,Professional Services,82
+A01525,Netherlands,SMB,Technology,89
+A01526,France,SMB,Manufacturing,41
+A01527,UK,SMB,Retail,60
+A01528,UK,SMB,Manufacturing,51
+A01529,France,Mid-market,Manufacturing,527
+A01530,Netherlands,SMB,Retail,63
+A01531,Germany,Mid-market,Logistics,505
+A01532,Netherlands,SMB,Professional Services,79
+A01533,Belgium,Mid-market,Manufacturing,152
+A01534,UK,SMB,Professional Services,27
+A01535,France,SMB,Logistics,90
+A01536,Netherlands,SMB,Professional Services,89
+A01537,Netherlands,Mid-market,Logistics,836
+A01538,UK,SMB,Retail,43
+A01539,Germany,Enterprise,Professional Services,5106
+A01540,Netherlands,SMB,Logistics,12
+A01541,Netherlands,Mid-market,Logistics,351
+A01542,Germany,SMB,Professional Services,75
+A01543,Belgium,Mid-market,Professional Services,408
+A01544,UK,SMB,Logistics,53
+A01545,Germany,SMB,Logistics,21
+A01546,Belgium,SMB,Logistics,54
+A01547,Netherlands,SMB,Technology,74
+A01548,Netherlands,SMB,Retail,61
+A01549,Netherlands,Enterprise,Logistics,6010
+A01550,UK,SMB,Professional Services,92
+A01551,France,SMB,Technology,31
+A01552,UK,Enterprise,Manufacturing,3695
+A01553,Netherlands,SMB,Retail,66
+A01554,Netherlands,SMB,Manufacturing,53
+A01555,UK,Mid-market,Technology,981
+A01556,Netherlands,Enterprise,Retail,1537
+A01557,Netherlands,Mid-market,Manufacturing,210
+A01558,France,SMB,Logistics,40
+A01559,Belgium,Enterprise,Professional Services,5126
+A01560,Germany,SMB,Retail,90
+A01561,France,Enterprise,Logistics,5447
+A01562,Belgium,Mid-market,Technology,493
+A01563,France,Enterprise,Technology,2501
+A01564,Germany,SMB,Retail,49
+A01565,Netherlands,SMB,Retail,57
+A01566,France,Mid-market,Professional Services,625
+A01567,UK,SMB,Manufacturing,64
+A01568,Belgium,Mid-market,Technology,486
+A01569,UK,Enterprise,Retail,2416
+A01570,Netherlands,Mid-market,Retail,237
+A01571,Netherlands,SMB,Technology,23
+A01572,France,SMB,Manufacturing,65
+A01573,Netherlands,SMB,Retail,87
+A01574,France,SMB,Technology,89
+A01575,UK,SMB,Retail,38
+A01576,Germany,Mid-market,Manufacturing,171
+A01577,France,Mid-market,Logistics,667
+A01578,Belgium,Mid-market,Logistics,134
+A01579,Netherlands,SMB,Technology,66
+A01580,UK,Mid-market,Logistics,444
+A01581,Germany,Mid-market,Professional Services,855
+A01582,UK,Enterprise,Manufacturing,6628
+A01583,Belgium,Mid-market,Technology,765
+A01584,Netherlands,Mid-market,Retail,465
+A01585,Belgium,SMB,Technology,85
+A01586,Netherlands,SMB,Retail,57
+A01587,France,Enterprise,Technology,6626
+A01588,UK,SMB,Manufacturing,42
+A01589,UK,SMB,Retail,50
+A01590,UK,SMB,Manufacturing,85
+A01591,France,SMB,Retail,45
+A01592,France,Mid-market,Logistics,119
+A01593,Germany,Mid-market,Logistics,441
+A01594,UK,SMB,Logistics,45
+A01595,France,SMB,Retail,47
+A01596,Belgium,Enterprise,Retail,1635
+A01597,Germany,SMB,Manufacturing,21
+A01598,Belgium,Enterprise,Technology,3916
+A01599,Germany,SMB,Logistics,48
+A01600,Belgium,Mid-market,Professional Services,126
+A01601,Netherlands,Mid-market,Professional Services,450
+A01602,Netherlands,Mid-market,Professional Services,388
+A01603,Germany,SMB,Logistics,13
+A01604,France,Enterprise,Technology,3253
+A01605,Belgium,Mid-market,Technology,347
+A01606,Germany,Mid-market,Technology,229
+A01607,Netherlands,SMB,Professional Services,77
+A01608,Germany,SMB,Professional Services,16
+A01609,France,SMB,Professional Services,62
+A01610,France,SMB,Manufacturing,69
+A01611,Belgium,SMB,Logistics,82
+A01612,Germany,Mid-market,Retail,591
+A01613,Belgium,SMB,Professional Services,58
+A01614,Belgium,SMB,Professional Services,78
+A01615,Belgium,SMB,Retail,86
+A01616,France,SMB,Professional Services,28
+A01617,UK,SMB,Logistics,81
+A01618,Germany,Mid-market,Retail,516
+A01619,Belgium,SMB,Professional Services,18
+A01620,Netherlands,Enterprise,Logistics,6511
+A01621,Netherlands,SMB,Manufacturing,97
+A01622,UK,SMB,Retail,22
+A01623,France,Enterprise,Logistics,1132
+A01624,Belgium,SMB,Logistics,92
+A01625,Belgium,SMB,Manufacturing,63
+A01626,Belgium,Enterprise,Retail,2971
+A01627,Germany,Enterprise,Logistics,8132
+A01628,Netherlands,Mid-market,Manufacturing,454
+A01629,Netherlands,SMB,Technology,39
+A01630,UK,Mid-market,Technology,360
+A01631,Germany,Enterprise,Professional Services,6387
+A01632,France,Enterprise,Manufacturing,2210
+A01633,France,SMB,Retail,42
+A01634,Netherlands,SMB,Technology,37
+A01635,France,SMB,Retail,15
+A01636,Netherlands,SMB,Retail,78
+A01637,Netherlands,Mid-market,Retail,107
+A01638,Netherlands,SMB,Technology,96
+A01639,UK,SMB,Retail,18
+A01640,France,SMB,Retail,42
+A01641,UK,SMB,Logistics,18
+A01642,France,SMB,Technology,43
+A01643,Germany,SMB,Professional Services,64
+A01644,Belgium,SMB,Manufacturing,17
+A01645,UK,Enterprise,Manufacturing,5732
+A01646,France,SMB,Manufacturing,79
+A01647,Netherlands,Mid-market,Manufacturing,509
+A01648,Germany,SMB,Technology,20
+A01649,UK,SMB,Retail,72
+A01650,France,SMB,Professional Services,26
+A01651,UK,SMB,Logistics,11
+A01652,France,SMB,Professional Services,49
+A01653,Netherlands,SMB,Technology,34
+A01654,UK,Mid-market,Logistics,125
+A01655,Belgium,SMB,Logistics,79
+A01656,Belgium,SMB,Manufacturing,63
+A01657,UK,Mid-market,Technology,918
+A01658,Netherlands,SMB,Logistics,53
+A01659,UK,SMB,Manufacturing,49
+A01660,Germany,SMB,Logistics,85
+A01661,UK,SMB,Professional Services,17
+A01662,Netherlands,SMB,Professional Services,42
+A01663,France,Enterprise,Logistics,8188
+A01664,Belgium,Enterprise,Retail,3632
+A01665,Netherlands,Enterprise,Logistics,8966
+A01666,Netherlands,SMB,Logistics,35
+A01667,UK,SMB,Manufacturing,47
+A01668,Netherlands,SMB,Logistics,90
+A01669,Belgium,SMB,Technology,31
+A01670,UK,SMB,Logistics,97
+A01671,Belgium,SMB,Professional Services,13
+A01672,France,SMB,Logistics,33
+A01673,France,SMB,Logistics,63
+A01674,Belgium,SMB,Manufacturing,63
+A01675,France,Mid-market,Technology,918
+A01676,France,SMB,Logistics,96
+A01677,Netherlands,Enterprise,Technology,7100
+A01678,Belgium,SMB,Professional Services,69
+A01679,Belgium,Mid-market,Professional Services,385
+A01680,Belgium,SMB,Manufacturing,82
+A01681,Netherlands,SMB,Logistics,67
+A01682,Belgium,SMB,Manufacturing,12
+A01683,Belgium,SMB,Manufacturing,84
+A01684,Netherlands,Mid-market,Professional Services,423
+A01685,UK,SMB,Technology,52
+A01686,France,SMB,Manufacturing,53
+A01687,France,Enterprise,Technology,8377
+A01688,Belgium,SMB,Retail,34
+A01689,France,Mid-market,Professional Services,452
+A01690,France,Mid-market,Technology,135
+A01691,Germany,SMB,Technology,41
+A01692,UK,SMB,Professional Services,17
+A01693,UK,SMB,Technology,62
+A01694,Netherlands,Mid-market,Manufacturing,903
+A01695,Belgium,SMB,Retail,51
+A01696,Netherlands,SMB,Logistics,92
+A01697,Germany,SMB,Professional Services,97
+A01698,UK,Enterprise,Professional Services,1484
+A01699,Netherlands,Mid-market,Logistics,564
+A01700,Germany,Enterprise,Technology,5754
+A01701,Germany,Mid-market,Technology,446
+A01702,Belgium,Mid-market,Technology,847
+A01703,France,SMB,Professional Services,45
+A01704,France,Enterprise,Retail,1496
+A01705,UK,SMB,Manufacturing,59
+A01706,France,SMB,Logistics,28
+A01707,Belgium,Mid-market,Professional Services,419
+A01708,Netherlands,Mid-market,Manufacturing,551
+A01709,Germany,SMB,Manufacturing,75
+A01710,UK,SMB,Retail,35
+A01711,UK,SMB,Manufacturing,44
+A01712,Belgium,Mid-market,Retail,161
+A01713,Germany,SMB,Logistics,44
+A01714,Netherlands,Mid-market,Retail,622
+A01715,UK,SMB,Logistics,65
+A01716,Belgium,Mid-market,Professional Services,363
+A01717,Germany,SMB,Manufacturing,15
+A01718,France,Enterprise,Manufacturing,6195
+A01719,Belgium,SMB,Manufacturing,68
+A01720,France,SMB,Retail,17
+A01721,UK,SMB,Professional Services,55
+A01722,Netherlands,SMB,Logistics,18
+A01723,Germany,SMB,Retail,50
+A01724,Netherlands,Mid-market,Technology,676
+A01725,Belgium,Enterprise,Logistics,7473
+A01726,Belgium,Mid-market,Retail,742
+A01727,UK,Mid-market,Retail,782
+A01728,France,SMB,Professional Services,31
+A01729,Netherlands,Mid-market,Manufacturing,861
+A01730,France,Mid-market,Retail,414
+A01731,Netherlands,SMB,Retail,43
+A01732,Belgium,Enterprise,Manufacturing,8088
+A01733,Belgium,SMB,Manufacturing,39
+A01734,UK,Mid-market,Logistics,167
+A01735,Germany,Enterprise,Retail,7429
+A01736,Germany,Mid-market,Retail,695
+A01737,Netherlands,SMB,Technology,62
+A01738,France,Mid-market,Professional Services,228
+A01739,France,SMB,Retail,66
+A01740,Belgium,Mid-market,Logistics,278
+A01741,Belgium,SMB,Manufacturing,59
+A01742,Netherlands,Mid-market,Manufacturing,557
+A01743,Germany,Enterprise,Professional Services,7954
+A01744,France,SMB,Technology,97
+A01745,Germany,SMB,Retail,27
+A01746,Netherlands,Mid-market,Technology,203
+A01747,UK,SMB,Retail,60
+A01748,Belgium,SMB,Retail,95
+A01749,France,SMB,Retail,24
+A01750,Germany,SMB,Professional Services,53
+A01751,UK,Mid-market,Retail,466
+A01752,Netherlands,Mid-market,Retail,386
+A01753,France,SMB,Technology,69
+A01754,UK,SMB,Logistics,36
+A01755,UK,SMB,Professional Services,54
+A01756,Germany,SMB,Retail,86
+A01757,Belgium,Mid-market,Professional Services,441
+A01758,Netherlands,SMB,Retail,11
+A01759,Netherlands,Mid-market,Retail,896
+A01760,Germany,Enterprise,Retail,3470
+A01761,UK,Mid-market,Retail,795
+A01762,Belgium,Mid-market,Technology,786
+A01763,France,SMB,Technology,57
+A01764,Germany,SMB,Retail,17
+A01765,Netherlands,SMB,Retail,95
+A01766,Germany,Mid-market,Retail,712
+A01767,Netherlands,Mid-market,Retail,481
+A01768,Netherlands,SMB,Logistics,86
+A01769,Belgium,SMB,Manufacturing,80
+A01770,Netherlands,SMB,Manufacturing,78
+A01771,Netherlands,Mid-market,Technology,251
+A01772,France,Mid-market,Retail,669
+A01773,Germany,Mid-market,Manufacturing,357
+A01774,France,Enterprise,Manufacturing,1706
+A01775,Netherlands,SMB,Logistics,40
+A01776,Germany,Mid-market,Professional Services,193
+A01777,France,Mid-market,Manufacturing,195
+A01778,Belgium,SMB,Retail,75
+A01779,France,Enterprise,Manufacturing,5516
+A01780,France,SMB,Professional Services,45
+A01781,France,Mid-market,Logistics,273
+A01782,Germany,Mid-market,Technology,793
+A01783,Germany,Enterprise,Retail,6707
+A01784,France,SMB,Technology,62
+A01785,Netherlands,SMB,Professional Services,27
+A01786,Belgium,Mid-market,Professional Services,211
+A01787,Belgium,Mid-market,Manufacturing,211
+A01788,Germany,SMB,Professional Services,12
+A01789,Germany,Mid-market,Technology,972
+A01790,Germany,SMB,Manufacturing,43
+A01791,Belgium,Mid-market,Retail,692
+A01792,Belgium,Enterprise,Logistics,9840
+A01793,Netherlands,SMB,Logistics,94
+A01794,France,SMB,Retail,38
+A01795,Netherlands,Enterprise,Manufacturing,5408
+A01796,France,Mid-market,Technology,516
+A01797,Germany,Enterprise,Manufacturing,1300
+A01798,Germany,SMB,Professional Services,79
+A01799,France,Enterprise,Technology,6169
+A01800,Germany,SMB,Professional Services,43
+A01801,Germany,SMB,Manufacturing,60
+A01802,Belgium,SMB,Logistics,76
+A01803,UK,Mid-market,Manufacturing,113
+A01804,Netherlands,Enterprise,Manufacturing,6814
+A01805,Germany,Mid-market,Manufacturing,875
+A01806,UK,Mid-market,Technology,753
+A01807,France,SMB,Technology,65
+A01808,Germany,SMB,Manufacturing,18
+A01809,France,SMB,Logistics,77
+A01810,Netherlands,SMB,Logistics,77
+A01811,Netherlands,SMB,Retail,54
+A01812,Belgium,Enterprise,Manufacturing,6243
+A01813,France,Mid-market,Technology,656
+A01814,Belgium,Mid-market,Professional Services,209
+A01815,Germany,SMB,Retail,33
+A01816,UK,Mid-market,Technology,813
+A01817,France,SMB,Technology,97
+A01818,Belgium,SMB,Professional Services,34
+A01819,Netherlands,SMB,Technology,46
+A01820,Netherlands,SMB,Retail,92
+A01821,Belgium,SMB,Manufacturing,24
+A01822,UK,Mid-market,Retail,335
+A01823,UK,SMB,Logistics,15
+A01824,Germany,SMB,Technology,31
+A01825,Netherlands,SMB,Manufacturing,67
+A01826,UK,Mid-market,Retail,413
+A01827,Belgium,SMB,Technology,98
+A01828,Germany,SMB,Technology,90
+A01829,Belgium,Mid-market,Retail,906
+A01830,UK,SMB,Technology,75
+A01831,Germany,Enterprise,Logistics,7318
+A01832,Belgium,SMB,Technology,55
+A01833,Belgium,SMB,Manufacturing,99
+A01834,France,SMB,Manufacturing,18
+A01835,Belgium,Mid-market,Manufacturing,750
+A01836,Germany,SMB,Technology,22
+A01837,UK,Enterprise,Logistics,4053
+A01838,UK,SMB,Logistics,33
+A01839,UK,Mid-market,Manufacturing,641
+A01840,Belgium,SMB,Professional Services,80
+A01841,Netherlands,SMB,Logistics,17
+A01842,Germany,SMB,Manufacturing,64
+A01843,France,Mid-market,Retail,299
+A01844,UK,SMB,Professional Services,16
+A01845,France,Enterprise,Technology,4757
+A01846,France,Mid-market,Professional Services,623
+A01847,Netherlands,Enterprise,Retail,2816
+A01848,Belgium,SMB,Logistics,45
+A01849,Germany,Mid-market,Technology,958
+A01850,Netherlands,Mid-market,Professional Services,412
+A01851,UK,Mid-market,Professional Services,996
+A01852,Netherlands,Enterprise,Technology,8507
+A01853,Netherlands,Mid-market,Retail,433
+A01854,Netherlands,Enterprise,Manufacturing,6191
+A01855,France,Mid-market,Retail,738
+A01856,Netherlands,SMB,Technology,51
+A01857,UK,Mid-market,Logistics,466
+A01858,France,SMB,Logistics,39
+A01859,Germany,Enterprise,Logistics,2255
+A01860,Netherlands,Mid-market,Professional Services,122
+A01861,France,SMB,Logistics,40
+A01862,Netherlands,SMB,Manufacturing,81
+A01863,UK,SMB,Professional Services,31
+A01864,Germany,SMB,Manufacturing,26
+A01865,France,SMB,Manufacturing,39
+A01866,Netherlands,Mid-market,Technology,639
+A01867,Netherlands,Mid-market,Technology,293
+A01868,Germany,Mid-market,Manufacturing,298
+A01869,Netherlands,SMB,Manufacturing,20
+A01870,Belgium,SMB,Manufacturing,39
+A01871,UK,SMB,Retail,29
+A01872,UK,Enterprise,Retail,8480
+A01873,Germany,SMB,Technology,91
+A01874,Belgium,SMB,Logistics,43
+A01875,France,SMB,Retail,17
+A01876,Netherlands,Mid-market,Technology,178
+A01877,Netherlands,SMB,Technology,39
+A01878,France,Mid-market,Technology,517
+A01879,France,Mid-market,Logistics,575
+A01880,Netherlands,Mid-market,Professional Services,373
+A01881,UK,SMB,Manufacturing,41
+A01882,Belgium,SMB,Professional Services,35
+A01883,France,SMB,Logistics,56
+A01884,UK,SMB,Retail,72
+A01885,UK,Mid-market,Professional Services,139
+A01886,UK,SMB,Logistics,53
+A01887,Germany,SMB,Manufacturing,68
+A01888,UK,SMB,Manufacturing,70
+A01889,France,Mid-market,Professional Services,607
+A01890,Belgium,SMB,Professional Services,57
+A01891,UK,Mid-market,Manufacturing,712
+A01892,Netherlands,SMB,Retail,44
+A01893,France,Enterprise,Professional Services,6105
+A01894,Netherlands,Mid-market,Manufacturing,387
+A01895,Germany,SMB,Logistics,49
+A01896,France,SMB,Manufacturing,21
+A01897,UK,SMB,Retail,41
+A01898,UK,SMB,Logistics,22
+A01899,Germany,SMB,Retail,30
+A01900,Germany,Enterprise,Manufacturing,4775
+A01901,France,Mid-market,Professional Services,550
+A01902,UK,SMB,Retail,94
+A01903,UK,Mid-market,Technology,123
+A01904,Germany,SMB,Professional Services,90
+A01905,Netherlands,Enterprise,Retail,3954
+A01906,Belgium,SMB,Logistics,75
+A01907,Germany,Mid-market,Manufacturing,710
+A01908,Netherlands,Mid-market,Logistics,973
+A01909,Netherlands,SMB,Logistics,19
+A01910,France,SMB,Professional Services,97
+A01911,Germany,SMB,Professional Services,15
+A01912,France,Enterprise,Retail,8895
+A01913,Germany,Mid-market,Logistics,686
+A01914,Belgium,Mid-market,Professional Services,533
+A01915,Belgium,Mid-market,Technology,457
+A01916,France,Mid-market,Manufacturing,184
+A01917,Netherlands,SMB,Retail,82
+A01918,France,SMB,Professional Services,75
+A01919,Belgium,Mid-market,Retail,943
+A01920,Germany,SMB,Professional Services,75
+A01921,Germany,Enterprise,Technology,9613
+A01922,France,SMB,Manufacturing,89
+A01923,Germany,SMB,Technology,48
+A01924,France,Mid-market,Manufacturing,733
+A01925,Germany,SMB,Technology,33
+A01926,Germany,SMB,Professional Services,81
+A01927,Belgium,SMB,Manufacturing,64
+A01928,France,Mid-market,Technology,496
+A01929,France,Mid-market,Professional Services,665
+A01930,Belgium,SMB,Logistics,34
+A01931,Germany,SMB,Retail,66
+A01932,Netherlands,SMB,Technology,52
+A01933,UK,Enterprise,Technology,3896
+A01934,Netherlands,SMB,Logistics,97
+A01935,France,Enterprise,Retail,1573
+A01936,Germany,Enterprise,Retail,7819
+A01937,Germany,SMB,Professional Services,28
+A01938,Netherlands,Mid-market,Technology,300
+A01939,UK,Mid-market,Manufacturing,238
+A01940,France,SMB,Technology,19
+A01941,Germany,SMB,Logistics,21
+A01942,Belgium,Mid-market,Technology,849
+A01943,Netherlands,Mid-market,Technology,933
+A01944,France,Mid-market,Retail,626
+A01945,France,Enterprise,Professional Services,1124
+A01946,France,SMB,Manufacturing,87
+A01947,Netherlands,Mid-market,Professional Services,641
+A01948,UK,Enterprise,Retail,5687
+A01949,Germany,SMB,Technology,95
+A01950,Belgium,SMB,Logistics,46
+A01951,Belgium,SMB,Professional Services,42
+A01952,Germany,Enterprise,Technology,8018
+A01953,Netherlands,SMB,Technology,57
+A01954,Germany,Mid-market,Professional Services,745
+A01955,UK,SMB,Technology,72
+A01956,UK,SMB,Professional Services,85
+A01957,UK,Mid-market,Manufacturing,385
+A01958,Germany,SMB,Manufacturing,16
+A01959,Belgium,Enterprise,Retail,5298
+A01960,Netherlands,SMB,Technology,68
+A01961,Belgium,Enterprise,Retail,8353
+A01962,France,SMB,Professional Services,34
+A01963,Belgium,Enterprise,Professional Services,7708
+A01964,Belgium,Mid-market,Retail,848
+A01965,UK,SMB,Professional Services,82
+A01966,France,SMB,Manufacturing,82
+A01967,Germany,SMB,Technology,98
+A01968,France,Mid-market,Manufacturing,695
+A01969,Netherlands,Mid-market,Manufacturing,433
+A01970,Netherlands,SMB,Retail,49
+A01971,France,SMB,Manufacturing,77
+A01972,UK,Mid-market,Professional Services,312
+A01973,France,Mid-market,Retail,642
+A01974,Belgium,Mid-market,Logistics,615
+A01975,Netherlands,SMB,Professional Services,69
+A01976,France,Mid-market,Professional Services,479
+A01977,Belgium,Enterprise,Manufacturing,7658
+A01978,Germany,SMB,Manufacturing,16
+A01979,Netherlands,SMB,Technology,77
+A01980,Netherlands,SMB,Retail,83
+A01981,UK,Mid-market,Technology,897
+A01982,Belgium,SMB,Retail,93
+A01983,Germany,Enterprise,Professional Services,4143
+A01984,Germany,Mid-market,Logistics,141
+A01985,Netherlands,Mid-market,Professional Services,688
+A01986,UK,Mid-market,Technology,181
+A01987,Netherlands,SMB,Technology,35
+A01988,Belgium,Mid-market,Professional Services,732
+A01989,Germany,SMB,Technology,63
+A01990,Germany,Mid-market,Manufacturing,645
+A01991,Germany,Enterprise,Manufacturing,7760
+A01992,UK,Mid-market,Logistics,248
+A01993,Netherlands,Enterprise,Technology,8119
+A01994,Germany,SMB,Logistics,62
+A01995,Germany,Mid-market,Technology,478
+A01996,Germany,Mid-market,Manufacturing,517
+A01997,Netherlands,Mid-market,Professional Services,557
+A01998,UK,SMB,Professional Services,59
+A01999,Germany,SMB,Professional Services,40
+A02000,France,Mid-market,Manufacturing,300
+A02001,Germany,SMB,Professional Services,25
+A02002,UK,Mid-market,Manufacturing,406
+A02003,Germany,Mid-market,Manufacturing,334
+A02004,Germany,Enterprise,Professional Services,5645
+A02005,Germany,SMB,Logistics,92
+A02006,Germany,Enterprise,Retail,1972
+A02007,Netherlands,SMB,Professional Services,37
+A02008,Belgium,SMB,Logistics,14
+A02009,Netherlands,Mid-market,Logistics,977
+A02010,Germany,SMB,Technology,73
+A02011,Germany,SMB,Logistics,31
+A02012,Germany,SMB,Retail,47
+A02013,Belgium,SMB,Professional Services,75
+A02014,France,Mid-market,Technology,961
+A02015,UK,SMB,Manufacturing,61
+A02016,Germany,SMB,Manufacturing,34
+A02017,UK,Mid-market,Professional Services,727
+A02018,Netherlands,SMB,Manufacturing,71
+A02019,France,Mid-market,Technology,679
+A02020,Belgium,Enterprise,Retail,1413
+A02021,France,Mid-market,Professional Services,736
+A02022,UK,Enterprise,Professional Services,1176
+A02023,Germany,SMB,Manufacturing,91
+A02024,Netherlands,Mid-market,Professional Services,893
+A02025,Belgium,SMB,Manufacturing,60
+A02026,Netherlands,SMB,Technology,68
+A02027,Belgium,Mid-market,Professional Services,161
+A02028,Belgium,SMB,Technology,88
+A02029,UK,Enterprise,Logistics,3437
+A02030,France,Mid-market,Logistics,335
+A02031,UK,Enterprise,Manufacturing,7373
+A02032,Netherlands,SMB,Technology,94
+A02033,France,SMB,Manufacturing,54
+A02034,Netherlands,Mid-market,Professional Services,556
+A02035,Belgium,SMB,Manufacturing,59
+A02036,Belgium,Mid-market,Logistics,362
+A02037,UK,Mid-market,Professional Services,636
+A02038,Belgium,Enterprise,Logistics,9648
+A02039,Germany,Mid-market,Manufacturing,444
+A02040,Netherlands,SMB,Retail,79
+A02041,UK,SMB,Technology,79
+A02042,France,Mid-market,Technology,865
+A02043,Netherlands,SMB,Technology,75
+A02044,UK,SMB,Professional Services,92
+A02045,UK,SMB,Professional Services,74
+A02046,France,SMB,Retail,97
+A02047,Belgium,SMB,Professional Services,74
+A02048,Netherlands,SMB,Technology,85
+A02049,Netherlands,Mid-market,Professional Services,901
+A02050,Germany,SMB,Logistics,98
+A02051,Belgium,Mid-market,Technology,635
+A02052,Netherlands,SMB,Manufacturing,73
+A02053,Netherlands,Enterprise,Logistics,9703
+A02054,Belgium,SMB,Logistics,44
+A02055,Belgium,Mid-market,Manufacturing,207
+A02056,Belgium,SMB,Logistics,89
+A02057,Belgium,SMB,Manufacturing,66
+A02058,UK,SMB,Technology,48
+A02059,Belgium,Mid-market,Technology,745
+A02060,France,Enterprise,Logistics,1293
+A02061,UK,SMB,Manufacturing,52
+A02062,Germany,SMB,Logistics,33
+A02063,Netherlands,Mid-market,Technology,359
+A02064,Belgium,Mid-market,Manufacturing,972
+A02065,Germany,SMB,Retail,59
+A02066,UK,Mid-market,Retail,226
+A02067,France,SMB,Logistics,42
+A02068,UK,Mid-market,Technology,318
+A02069,Netherlands,SMB,Technology,91
+A02070,Belgium,SMB,Manufacturing,36
+A02071,France,SMB,Technology,42
+A02072,France,Mid-market,Logistics,400
+A02073,Germany,SMB,Professional Services,25
+A02074,UK,Mid-market,Logistics,802
+A02075,Germany,Mid-market,Manufacturing,618
+A02076,UK,Mid-market,Logistics,493
+A02077,France,SMB,Professional Services,45
+A02078,Netherlands,SMB,Professional Services,70
+A02079,UK,SMB,Retail,18
+A02080,Netherlands,Mid-market,Manufacturing,938
+A02081,Germany,Enterprise,Retail,6083
+A02082,UK,SMB,Professional Services,30
+A02083,UK,Enterprise,Logistics,5840
+A02084,UK,SMB,Professional Services,86
+A02085,France,SMB,Manufacturing,25
+A02086,Belgium,SMB,Manufacturing,57
+A02087,Germany,Mid-market,Logistics,637
+A02088,Belgium,SMB,Professional Services,82
+A02089,France,SMB,Manufacturing,61
+A02090,Netherlands,Mid-market,Professional Services,762
+A02091,France,Mid-market,Professional Services,796
+A02092,France,SMB,Technology,90
+A02093,Germany,SMB,Professional Services,42
+A02094,Germany,SMB,Professional Services,73
+A02095,France,SMB,Logistics,32
+A02096,Netherlands,SMB,Professional Services,85
+A02097,Netherlands,Mid-market,Retail,956
+A02098,Belgium,SMB,Logistics,36
+A02099,Germany,Mid-market,Logistics,605
+A02100,Belgium,SMB,Logistics,84
+A02101,France,SMB,Technology,12
+A02102,France,SMB,Manufacturing,73
+A02103,France,SMB,Manufacturing,83
+A02104,France,SMB,Manufacturing,88
+A02105,UK,SMB,Retail,27
+A02106,UK,Enterprise,Logistics,7814
+A02107,Germany,Mid-market,Manufacturing,807
+A02108,Belgium,SMB,Professional Services,10
+A02109,UK,Mid-market,Technology,734
+A02110,Netherlands,Mid-market,Logistics,663
+A02111,Belgium,Mid-market,Professional Services,971
+A02112,France,SMB,Professional Services,13
+A02113,UK,SMB,Professional Services,96
+A02114,France,SMB,Technology,61
+A02115,UK,SMB,Retail,34
+A02116,Netherlands,SMB,Technology,44
+A02117,Netherlands,Enterprise,Professional Services,7898
+A02118,UK,Enterprise,Retail,9964
+A02119,France,SMB,Logistics,38
+A02120,France,SMB,Technology,98
+A02121,Netherlands,SMB,Manufacturing,66
+A02122,Germany,SMB,Professional Services,27
+A02123,UK,Mid-market,Professional Services,637
+A02124,Germany,SMB,Professional Services,82
+A02125,France,Mid-market,Professional Services,149
+A02126,Germany,Enterprise,Manufacturing,1710
+A02127,Germany,Mid-market,Professional Services,104
+A02128,Netherlands,Mid-market,Professional Services,613
+A02129,UK,Mid-market,Retail,151
+A02130,UK,SMB,Manufacturing,93
+A02131,Netherlands,SMB,Professional Services,21
+A02132,Germany,Mid-market,Technology,164
+A02133,France,SMB,Manufacturing,33
+A02134,Germany,Mid-market,Logistics,786
+A02135,Belgium,SMB,Technology,91
+A02136,Germany,SMB,Technology,32
+A02137,Netherlands,SMB,Technology,56
+A02138,Germany,Enterprise,Professional Services,7963
+A02139,France,SMB,Manufacturing,81
+A02140,Netherlands,SMB,Technology,23
+A02141,UK,SMB,Manufacturing,85
+A02142,Netherlands,Mid-market,Manufacturing,880
+A02143,Netherlands,Enterprise,Retail,7614
+A02144,France,SMB,Manufacturing,57
+A02145,France,Enterprise,Professional Services,4522
+A02146,Germany,SMB,Retail,90
+A02147,Germany,Mid-market,Manufacturing,877
+A02148,Netherlands,SMB,Retail,56
+A02149,Belgium,SMB,Logistics,76
+A02150,Germany,Mid-market,Professional Services,459
+A02151,Netherlands,Mid-market,Retail,768
+A02152,Germany,SMB,Manufacturing,18
+A02153,UK,Mid-market,Manufacturing,911
+A02154,Germany,Enterprise,Manufacturing,5639
+A02155,UK,SMB,Manufacturing,63
+A02156,Germany,Mid-market,Manufacturing,270
+A02157,Netherlands,Mid-market,Retail,575
+A02158,Germany,SMB,Manufacturing,10
+A02159,Germany,Enterprise,Retail,9011
+A02160,Netherlands,SMB,Logistics,77
+A02161,France,Mid-market,Manufacturing,509
+A02162,Germany,SMB,Professional Services,85
+A02163,Belgium,SMB,Manufacturing,83
+A02164,France,Mid-market,Manufacturing,207
+A02165,France,Mid-market,Professional Services,148
+A02166,France,Enterprise,Logistics,3282
+A02167,Netherlands,Enterprise,Technology,1011
+A02168,Belgium,SMB,Logistics,61
+A02169,Netherlands,SMB,Manufacturing,57
+A02170,Belgium,SMB,Professional Services,58
+A02171,UK,SMB,Retail,16
+A02172,Belgium,SMB,Manufacturing,92
+A02173,France,Enterprise,Technology,9788
+A02174,Germany,Mid-market,Manufacturing,631
+A02175,UK,SMB,Manufacturing,10
+A02176,Germany,SMB,Retail,45
+A02177,France,Mid-market,Manufacturing,746
+A02178,Belgium,SMB,Retail,77
+A02179,UK,SMB,Retail,31
+A02180,UK,SMB,Manufacturing,84
+A02181,Netherlands,SMB,Manufacturing,97
+A02182,UK,SMB,Logistics,55
+A02183,Netherlands,Mid-market,Logistics,443
+A02184,France,SMB,Retail,57
+A02185,UK,Mid-market,Logistics,124
+A02186,Belgium,SMB,Logistics,57
+A02187,UK,Enterprise,Logistics,1242
+A02188,Germany,SMB,Logistics,13
+A02189,Germany,SMB,Retail,59
+A02190,Germany,SMB,Retail,55
+A02191,Germany,SMB,Manufacturing,98
+A02192,Belgium,SMB,Logistics,55
+A02193,France,Mid-market,Professional Services,981
+A02194,Belgium,SMB,Retail,82
+A02195,France,SMB,Manufacturing,40
+A02196,Germany,SMB,Technology,93
+A02197,Netherlands,Mid-market,Technology,534
+A02198,France,Enterprise,Retail,6354
+A02199,UK,Mid-market,Logistics,190
+A02200,UK,Mid-market,Retail,291
+A02201,Germany,Mid-market,Technology,569
+A02202,France,Mid-market,Retail,344
+A02203,Belgium,SMB,Manufacturing,63
+A02204,Belgium,Mid-market,Manufacturing,171
+A02205,Netherlands,Mid-market,Logistics,325
+A02206,France,SMB,Logistics,69
+A02207,Netherlands,Mid-market,Retail,650
+A02208,Netherlands,SMB,Retail,98
+A02209,Belgium,SMB,Manufacturing,90
+A02210,Netherlands,SMB,Logistics,82
+A02211,Germany,Mid-market,Manufacturing,100
+A02212,France,Enterprise,Professional Services,6422
+A02213,Belgium,SMB,Logistics,30
+A02214,France,SMB,Professional Services,34
+A02215,Netherlands,SMB,Logistics,28
+A02216,Belgium,SMB,Logistics,51
+A02217,UK,Enterprise,Manufacturing,2114
+A02218,UK,SMB,Manufacturing,57
+A02219,Belgium,SMB,Retail,24
+A02220,France,SMB,Logistics,55
+A02221,UK,Enterprise,Technology,6633
+A02222,France,SMB,Professional Services,26
+A02223,Netherlands,Mid-market,Professional Services,192
+A02224,UK,SMB,Professional Services,82
+A02225,Germany,SMB,Retail,76
+A02226,UK,Mid-market,Professional Services,335
+A02227,Germany,SMB,Retail,89
+A02228,UK,Mid-market,Technology,299
+A02229,France,SMB,Technology,93
+A02230,France,Mid-market,Logistics,201
+A02231,Germany,Mid-market,Logistics,694
+A02232,UK,Mid-market,Professional Services,117
+A02233,Netherlands,SMB,Logistics,27
+A02234,France,Mid-market,Manufacturing,464
+A02235,Germany,Enterprise,Logistics,1767
+A02236,France,SMB,Manufacturing,51
+A02237,Germany,SMB,Retail,30
+A02238,Belgium,Mid-market,Technology,189
+A02239,Germany,SMB,Retail,96
+A02240,Netherlands,Mid-market,Technology,983
+A02241,Netherlands,Mid-market,Professional Services,966
+A02242,Belgium,SMB,Manufacturing,23
+A02243,Germany,Mid-market,Professional Services,443
+A02244,Germany,Mid-market,Professional Services,394
+A02245,Belgium,SMB,Logistics,39
+A02246,Germany,Enterprise,Manufacturing,4749
+A02247,Germany,SMB,Technology,55
+A02248,Germany,SMB,Professional Services,53
+A02249,Germany,Mid-market,Manufacturing,362
+A02250,Belgium,SMB,Manufacturing,98
+A02251,France,Mid-market,Professional Services,981
+A02252,UK,SMB,Professional Services,39
+A02253,Belgium,SMB,Professional Services,29
+A02254,Netherlands,SMB,Technology,57
+A02255,Germany,Mid-market,Technology,432
+A02256,Germany,Mid-market,Professional Services,988
+A02257,France,Mid-market,Logistics,486
+A02258,Germany,Enterprise,Retail,1358
+A02259,UK,Mid-market,Technology,212
+A02260,Germany,Mid-market,Manufacturing,167
+A02261,France,SMB,Professional Services,44
+A02262,Netherlands,Enterprise,Professional Services,3848
+A02263,UK,Mid-market,Retail,871
+A02264,UK,Enterprise,Manufacturing,9015
+A02265,Belgium,SMB,Retail,22
+A02266,Germany,SMB,Retail,95
+A02267,Netherlands,Mid-market,Retail,625
+A02268,Belgium,SMB,Professional Services,37
+A02269,France,SMB,Logistics,46
+A02270,UK,Enterprise,Retail,4972
+A02271,Belgium,SMB,Manufacturing,25
+A02272,France,SMB,Retail,88
+A02273,UK,SMB,Technology,11
+A02274,UK,SMB,Logistics,16
+A02275,France,Mid-market,Manufacturing,346
+A02276,Netherlands,Enterprise,Manufacturing,2292
+A02277,Netherlands,Enterprise,Manufacturing,1556
+A02278,France,Mid-market,Professional Services,445
+A02279,France,Mid-market,Manufacturing,439
+A02280,Netherlands,SMB,Retail,21
+A02281,Netherlands,Enterprise,Logistics,8291
+A02282,Belgium,SMB,Logistics,89
+A02283,Belgium,SMB,Professional Services,74
+A02284,Netherlands,Enterprise,Retail,5699
+A02285,France,Enterprise,Manufacturing,9526
+A02286,Netherlands,SMB,Technology,41
+A02287,Belgium,Mid-market,Technology,484
+A02288,UK,SMB,Logistics,11
+A02289,UK,SMB,Technology,73
+A02290,France,SMB,Manufacturing,18
+A02291,Belgium,SMB,Manufacturing,69
+A02292,UK,Mid-market,Retail,804
+A02293,Belgium,SMB,Logistics,29
+A02294,France,SMB,Retail,65
+A02295,Belgium,SMB,Technology,37
+A02296,France,Enterprise,Retail,4584
+A02297,UK,Mid-market,Technology,576
+A02298,France,Enterprise,Technology,3245
+A02299,UK,SMB,Technology,81
+A02300,Netherlands,Mid-market,Technology,455
+A02301,Netherlands,Mid-market,Retail,515
+A02302,Netherlands,SMB,Retail,83
+A02303,France,SMB,Manufacturing,30
+A02304,Belgium,SMB,Retail,50
+A02305,Germany,SMB,Technology,99
+A02306,Netherlands,SMB,Technology,45
+A02307,UK,SMB,Manufacturing,20
+A02308,Belgium,SMB,Professional Services,35
+A02309,Belgium,Mid-market,Logistics,960
+A02310,France,SMB,Logistics,78
+A02311,France,SMB,Logistics,82
+A02312,Netherlands,Mid-market,Logistics,328
+A02313,Netherlands,SMB,Logistics,85
+A02314,UK,SMB,Retail,45
+A02315,Germany,SMB,Manufacturing,81
+A02316,Belgium,SMB,Manufacturing,89
+A02317,Belgium,SMB,Professional Services,28
+A02318,Germany,SMB,Logistics,94
+A02319,Germany,SMB,Retail,66
+A02320,Belgium,Enterprise,Logistics,7577
+A02321,Netherlands,Enterprise,Technology,7810
+A02322,France,SMB,Logistics,25
+A02323,UK,SMB,Logistics,77
+A02324,Belgium,SMB,Retail,29
+A02325,Belgium,Mid-market,Technology,344
+A02326,Netherlands,Mid-market,Manufacturing,204
+A02327,Netherlands,SMB,Professional Services,26
+A02328,Germany,SMB,Professional Services,98
+A02329,Germany,SMB,Technology,39
+A02330,Netherlands,Enterprise,Technology,4483
+A02331,UK,Enterprise,Professional Services,5318
+A02332,Netherlands,SMB,Professional Services,74
+A02333,Belgium,Mid-market,Retail,616
+A02334,France,SMB,Logistics,58
+A02335,Belgium,Mid-market,Retail,853
+A02336,Germany,Enterprise,Retail,5463
+A02337,Germany,SMB,Professional Services,79
+A02338,Belgium,SMB,Retail,91
+A02339,Germany,Mid-market,Technology,708
+A02340,Belgium,SMB,Manufacturing,13
+A02341,Netherlands,Mid-market,Manufacturing,337
+A02342,Netherlands,SMB,Logistics,65
+A02343,Belgium,Enterprise,Technology,5309
+A02344,Belgium,SMB,Technology,35
+A02345,Netherlands,SMB,Professional Services,40
+A02346,UK,SMB,Retail,17
+A02347,Netherlands,SMB,Retail,31
+A02348,UK,SMB,Professional Services,80
+A02349,Belgium,Mid-market,Technology,109
+A02350,UK,SMB,Logistics,85
+A02351,UK,SMB,Professional Services,40
+A02352,Germany,SMB,Retail,82
+A02353,Belgium,SMB,Technology,33
+A02354,Germany,Enterprise,Manufacturing,8458
+A02355,France,Enterprise,Technology,6147
+A02356,Germany,SMB,Manufacturing,86
+A02357,France,Mid-market,Manufacturing,156
+A02358,UK,Mid-market,Professional Services,817
+A02359,France,Enterprise,Retail,3434
+A02360,Netherlands,SMB,Logistics,42
+A02361,Germany,SMB,Professional Services,14
+A02362,Belgium,SMB,Retail,95
+A02363,France,Enterprise,Manufacturing,6772
+A02364,France,Mid-market,Technology,982
+A02365,France,SMB,Manufacturing,61
+A02366,Germany,SMB,Retail,24
+A02367,France,Mid-market,Logistics,403
+A02368,Belgium,Enterprise,Manufacturing,4958
+A02369,UK,SMB,Technology,23
+A02370,Belgium,Mid-market,Manufacturing,938
+A02371,UK,SMB,Professional Services,96
+A02372,UK,SMB,Retail,60
+A02373,Netherlands,Mid-market,Technology,625
+A02374,Germany,Mid-market,Retail,733
+A02375,Germany,Enterprise,Retail,7112
+A02376,Netherlands,SMB,Retail,15
+A02377,Netherlands,SMB,Logistics,57
+A02378,Belgium,SMB,Manufacturing,79
+A02379,Germany,SMB,Logistics,82
+A02380,Netherlands,SMB,Retail,63
+A02381,Germany,SMB,Retail,90
+A02382,Germany,SMB,Manufacturing,62
+A02383,Netherlands,SMB,Manufacturing,44
+A02384,Netherlands,SMB,Professional Services,49
+A02385,Belgium,Mid-market,Manufacturing,721
+A02386,UK,SMB,Manufacturing,89
+A02387,France,Mid-market,Professional Services,306
+A02388,Belgium,Enterprise,Logistics,3641
+A02389,UK,Mid-market,Logistics,686
+A02390,UK,SMB,Retail,78
+A02391,Netherlands,SMB,Retail,45
+A02392,UK,Mid-market,Manufacturing,678
+A02393,Netherlands,SMB,Technology,10
+A02394,Netherlands,SMB,Technology,36
+A02395,France,SMB,Manufacturing,95
+A02396,Belgium,Mid-market,Professional Services,618
+A02397,Netherlands,SMB,Logistics,88
+A02398,Germany,Mid-market,Logistics,295
+A02399,Germany,SMB,Retail,36
